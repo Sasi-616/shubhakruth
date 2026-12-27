@@ -1,0 +1,1912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubhakruth Medical Genetics Pvt. Ltd. | Predict, Prevent, Treat Disease</title>
+  <meta name="description" content="Leading genetic diagnostics and healthcare center in Visakhapatnam, Andhra Pradesh. Incubated at VFSTR TBI Council, providing NGS, Exome Sequencing, Prenatal Screening, Oncology Genetics, and Molecular Reagents.">
+  <link rel="canonical" href="https://shubhakruthgenetics.com/">
+  <meta property="og:url" content="https://shubhakruthgenetics.com/">
+  <link rel="icon" type="image/png" href="assets/brandkit/Favicon.png">
+
+  <!-- Google Fonts: Montserrat & Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF6F00',
+              black: '#000000',
+              gray: '#333333',
+              light: '#F5F5F5',
+              tint: '#FFF3E8',
+              accent: '#E65100'
+            }
+          },
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            script: ['Caveat', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-montserrat bg-brand-light text-brand-black antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- 0. Site Preloader -->
+  <div id="sitePreloader" class="site-preloader">
+    <img src="assets/brandkit/Preloder.svg" alt="Shubhakruth Medical Genetics Preloader" class="preloader-img mb-4">
+    <div class="flex items-center gap-2 text-brand-orange">
+      <i data-lucide="dna" class="w-4 h-4 animate-spin"></i>
+      <p class="text-xs font-bold uppercase tracking-widest">Predict • Prevent • Treat Disease</p>
+    </div>
+  </div>
+
+  <!-- Top Announcement / Contact Bar -->
+  <div class="bg-[#0b0f19] text-white text-xs py-2.5 px-4 border-b border-gray-800">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4 flex-wrap justify-center text-gray-300 text-[11.5px]">
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange shrink-0"></i>
+          <span>Health City, Chinagadili, Visakhapatnam – 530040</span>
+        </span>
+        <span class="hidden md:inline text-gray-700">|</span>
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-orange shrink-0"></i>
+          <span>Helpline: +91 94944 67890 / +91 891 3500200</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3.5 flex-wrap justify-center text-[11.5px]">
+        <span class="text-brand-orange font-semibold flex items-center gap-1.5">
+          <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Incubated at VFSTR TBI</span>
+        </span>
+        <span class="text-gray-700 hidden sm:inline">|</span>
+        <a href="/clinicians" class="text-gray-300 hover:text-white transition flex items-center gap-1.5">
+          <i data-lucide="stethoscope" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Clinician Portal</span>
+        </a>
+        <span class="text-gray-700 hidden sm:inline">|</span>
+        <a href="/contact" class="text-gray-300 hover:text-white transition flex items-center gap-1.5">
+          <i data-lucide="flask-conical" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Visit Lab</span>
+        </a>
+        <div class="flex items-center gap-2 pl-2 text-gray-400 border-l border-gray-700">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-3.5 h-3.5"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="YouTube"><i data-lucide="youtube" class="w-3.5 h-3.5"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="X (Twitter)"><i data-lucide="twitter" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header transparent-nav dark-hero sticky top-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-3 group focus:outline-none shrink-0 pr-6">
+          <img id="siteHeaderLogo" src="assets/brandkit/Logo.svg" alt="Shubhakruth Medical Genetics Pvt. Ltd." class="header-logo h-14 sm:h-16 w-auto transition-transform duration-300 group-hover:scale-105">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-5 2xl:space-x-6 text-[13px] font-semibold tracking-tight">
+          <a href="/about" class="nav-link py-2">About Us</a>
+          <a href="/services" class="nav-link py-2">Genetic Services</a>
+          <a href="/test-catalog" class="nav-link py-2">Test Directory</a>
+          <a href="/genetic-counseling" class="nav-link py-2">Genetic Counseling</a>
+          <a href="/reagents-kits" class="nav-link py-2">Reagents & Kits</a>
+          <a href="/clinicians" class="nav-link py-2">For Clinicians</a>
+          <a href="/contact" class="nav-link py-2">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="hidden sm:flex items-center shrink-0">
+          <button data-open-modal="modal-book-test" class="px-6 py-2.5 bg-brand-orange hover:bg-brand-accent text-white text-xs sm:text-sm font-bold rounded-full transition duration-200 shadow-md hover:shadow-orange-500/30 flex items-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Book Test</span>
+          </button>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="mobileToggle" class="xl:hidden mobile-toggle p-2.5 rounded-lg text-brand-black hover:bg-white/10 focus:outline-none" aria-label="Toggle navigation menu">
+          <div class="w-6 h-5 flex flex-col justify-between">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="navMenu" class="nav-menu-drawer xl:hidden">
+      <div class="w-full flex flex-col gap-3 font-semibold text-sm">
+        <a href="/about" class="nav-link py-2">About Us</a>
+        <a href="/services" class="nav-link py-2">Genetic Services</a>
+        <a href="/test-catalog" class="nav-link py-2">Test Directory</a>
+        <a href="/genetic-counseling" class="nav-link py-2">Genetic Counseling</a>
+        <a href="/reagents-kits" class="nav-link py-2">Reagents & Kits</a>
+        <a href="/clinicians" class="nav-link py-2">For Clinicians</a>
+        <a href="/contact" class="nav-link py-2">Contact Us</a>
+        
+        <div class="pt-4 border-t border-gray-200 flex flex-col gap-2.5">
+          <button onclick="window.openModal('modal-sample-tracker')" class="w-full py-3 bg-[#FFF3E8] text-[#E65100] border border-orange-200 text-center font-bold rounded-xl flex items-center justify-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4 text-brand-orange"></i>
+            <span>Track Sample / TRF</span>
+          </button>
+          <button onclick="window.openModal('modal-sample-report')" class="w-full py-3 bg-gray-100 text-brand-black text-center font-bold rounded-xl flex items-center justify-center gap-2 border border-gray-200">
+            <i data-lucide="bar-chart-3" class="w-4 h-4 text-brand-orange"></i>
+            <span>Inspect Sample Report</span>
+          </button>
+          <button data-open-modal="modal-book-test" class="w-full py-3 bg-brand-orange text-white text-center font-bold rounded-xl shadow flex items-center justify-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Book a Genetic Test</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Cinematic Hero Section (Built from User Reference & herobckgrnd image) -->
+  <section class="relative min-h-[620px] lg:min-h-[740px] flex items-end pb-12 lg:pb-16 -mt-20 pt-28 lg:pt-36 overflow-hidden bg-brand-black border-b border-gray-900">
+    <!-- Background Image with Gradient Masking -->
+    <div class="absolute inset-0 z-0 select-none pointer-events-none">
+      <img src="assets/images/herobckgrnd.png" alt="Shubhakruth Medical Genetics Research Laboratory" class="w-full h-full object-cover object-center transform scale-100 lg:scale-[1.01] transition-transform duration-1000 ease-out brightness-105 contrast-105">
+      <!-- Multi-layer Gradient Overlays balanced for maximum image clarity & sharp text -->
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 via-50% to-transparent sm:w-4/5 lg:w-3/5"></div>
+      <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brand-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="max-w-4xl space-y-6">
+        
+        <!-- Super-title Tag / Live Genetics Pulse Pill -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/60 border border-brand-orange/40 text-brand-orange text-xs font-bold tracking-wider uppercase backdrop-blur-md shadow-lg">
+          <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+          <span>Predict • Prevent • Treat Disease</span>
+        </div>
+
+        <!-- Main Headline (Matching the Reference visual style: Bold, multi-line, high impact) -->
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
+          Building India’s<br>
+          <span class="text-white">Genomic </span><span class="text-brand-orange">Architecture</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-base sm:text-lg lg:text-xl text-gray-200 max-w-2xl font-normal leading-relaxed">
+          Andhra Pradesh’s premier health-tech clinical genetics center. Delivering Next-Generation Sequencing (NGS), rare disease diagnostics, comprehensive prenatal screening, and indigenous molecular biochemistry reagents.
+        </p>
+
+        <!-- Action Buttons (Matching Reference: Primary Pill with ↗ + Dark Glass Pill) -->
+        <div class="pt-2 flex flex-wrap gap-4 items-center">
+          <button data-open-modal="modal-book-test" class="px-8 py-4 bg-brand-orange hover:bg-brand-accent text-white font-extrabold text-sm sm:text-base rounded-full transition-all duration-200 shadow-xl hover:shadow-orange-500/40 flex items-center gap-2.5 transform hover:-translate-y-0.5 cursor-pointer">
+            <span>Book a Genetic Test</span>
+            <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+          </button>
+          
+          <a href="/services#test-finder-section" class="px-8 py-4 bg-black/50 hover:bg-white/10 text-white border border-white/30 backdrop-blur-md font-bold text-sm sm:text-base rounded-full transition-all duration-200 flex items-center gap-2.5 transform hover:-translate-y-0.5 shadow-lg">
+            <i data-lucide="sparkles" class="w-4 h-4 text-brand-orange"></i>
+            <span>Interactive Test Finder</span>
+          </a>
+
+          <button onclick="window.openModal('modal-sample-report')" class="px-6 py-4 bg-black/40 hover:bg-white/10 text-gray-200 hover:text-white border border-white/20 backdrop-blur-md font-semibold text-xs sm:text-sm rounded-full transition-all duration-200 flex items-center gap-2 cursor-pointer">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-brand-orange"></i>
+            <span>Sample ACMG Report</span>
+          </button>
+        </div>
+
+        <!-- Bottom Pill Badges Strip (Directly matching the reference layout) -->
+        <div class="pt-6 sm:pt-8 flex flex-wrap gap-3 items-center text-xs font-semibold">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-gray-200 shadow-sm hover:border-brand-orange/60 hover:text-white transition">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange"></i>
+            <span>99.9% NGS Accuracy</span>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-gray-200 shadow-sm hover:border-brand-orange/60 hover:text-white transition">
+            <i data-lucide="shield-check" class="w-4 h-4 text-brand-orange"></i>
+            <span>ACMG / AMP 5-Tier Criteria</span>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-gray-200 shadow-sm hover:border-brand-orange/60 hover:text-white transition">
+            <i data-lucide="dna" class="w-4 h-4 text-brand-orange"></i>
+            <span>8 Clinical Verticals</span>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-gray-200 shadow-sm hover:border-brand-orange/60 hover:text-white transition">
+            <i data-lucide="building-2" class="w-4 h-4 text-brand-orange"></i>
+            <span>Incubated at VFSTR TBI</span>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-gray-200 shadow-sm hover:border-brand-orange/60 hover:text-white transition">
+            <i data-lucide="map-pin" class="w-4 h-4 text-brand-orange"></i>
+            <span>Health City Visakhapatnam</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 1.5 Real-Time Diagnostic Barcode Tracker Bar (NEW UI/UX) -->
+  <section class="bg-gradient-to-r from-gray-900 via-brand-black to-gray-900 text-white py-6 border-y border-gray-800 relative z-10 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4 text-center sm:text-left">
+          <div class="w-14 h-14 rounded-2xl bg-white/10 border border-brand-orange/40 flex items-center justify-center p-1.5 shrink-0 shadow-md">
+            <img src="assets/brandkit/illustratiions/limstrack.png" alt="LIMS Laboratory Tracking Illustration" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <div class="flex items-center gap-2 justify-center sm:justify-start">
+              <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+              <h3 class="text-sm sm:text-base font-bold text-white tracking-wide">Live Sample & TRF Tracker</h3>
+              <span class="px-2 py-0.5 bg-brand-tint/20 text-brand-orange text-[10px] font-mono font-bold rounded border border-brand-orange/30">LIMS 24/7</span>
+            </div>
+            <p class="text-xs text-gray-400 mt-0.5">Enter patient barcode or test requisition number to inspect real-time laboratory workflow milestones.</p>
+          </div>
+        </div>
+
+        <!-- Inline Barcode Input Form -->
+        <div class="w-full lg:w-auto flex-1 max-w-xl">
+          <div class="flex gap-2">
+            <div class="relative flex-1">
+              <i data-lucide="barcode" class="w-4 h-4 text-gray-500 absolute left-3.5 top-3.5"></i>
+              <input id="quick-barcode-input" type="text" placeholder="Sample Barcode (e.g. SMG-NIPT-9021, SMG-WES-4412)..." class="w-full pl-10 pr-4 py-3 rounded-xl bg-gray-800/90 border border-gray-700 text-white placeholder-gray-500 focus:border-brand-orange outline-none font-mono text-xs uppercase tracking-wider font-bold">
+            </div>
+            <button onclick="window.trackSampleBarcode(document.getElementById('quick-barcode-input').value)" class="px-6 py-3 bg-brand-orange hover:bg-orange-600 text-white font-bold text-xs rounded-xl shadow-lg transition flex items-center gap-2 shrink-0">
+              <i data-lucide="search" class="w-4 h-4"></i>
+              <span>Track Now</span>
+            </button>
+          </div>
+          <!-- Quick demo click chips -->
+          <div class="flex flex-wrap items-center gap-2 mt-2 text-[11px] text-gray-400">
+            <span class="font-semibold text-gray-500">Demo Barcodes:</span>
+            <button onclick="window.trackSampleBarcode('SMG-NIPT-9021')" class="text-gray-300 hover:text-brand-orange font-mono underline transition">SMG-NIPT-9021</button>
+            <span>•</span>
+            <button onclick="window.trackSampleBarcode('SMG-WES-4412')" class="text-gray-300 hover:text-brand-orange font-mono underline transition">SMG-WES-4412</button>
+            <span>•</span>
+            <button onclick="window.trackSampleBarcode('SMG-ONCO-3180')" class="text-gray-300 hover:text-brand-orange font-mono underline transition">SMG-ONCO-3180</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Impact Counter Stats Section -->
+  <section class="stats-bar-section bg-brand-black text-white py-12 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-800">
+        <div class="pt-4 md:pt-0">
+          <div class="stat-number text-3xl sm:text-4xl font-extrabold text-brand-orange" data-target="10000" data-suffix="+">0</div>
+          <div class="text-xs sm:text-sm text-gray-400 mt-1 font-medium">Genomic Tests Analyzed</div>
+        </div>
+        <div class="pt-4 md:pt-0">
+          <div class="stat-number text-3xl sm:text-4xl font-extrabold text-white" data-target="5000" data-suffix="+">0</div>
+          <div class="text-xs sm:text-sm text-gray-400 mt-1 font-medium">Families Counseled</div>
+        </div>
+        <div class="pt-4 md:pt-0">
+          <div class="stat-number text-3xl sm:text-4xl font-extrabold text-brand-orange" data-target="500" data-suffix="+">0</div>
+          <div class="text-xs sm:text-sm text-gray-400 mt-1 font-medium">Partner Clinicians & Hospitals</div>
+        </div>
+        <div class="pt-4 md:pt-0">
+          <div class="stat-number text-3xl sm:text-4xl font-extrabold text-white" data-target="20000" data-suffix="+">0</div>
+          <div class="text-xs sm:text-sm text-gray-400 mt-1 font-medium">OMIM Genes in Library</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. About Our Company Section (Positioned Directly After Stats) -->
+  <section class="py-20 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
+            <img src="assets/images/lab-scientist.jpg" alt="SMGPL Laboratory Team" class="w-full h-96 object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6 text-white">
+              <div>
+                <span class="px-3 py-1 bg-brand-orange rounded-md text-[11px] font-bold uppercase tracking-wider">Health City Visakhapatnam</span>
+                <h4 class="text-lg font-bold mt-1">Directing Precision Healthcare in Andhra Pradesh</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-orange bg-brand-tint px-3.5 py-1 rounded-full border border-orange-200">About Our Company</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-black tracking-tight leading-tight">
+            Pioneering Medical Genetics from Visakhapatnam
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+            Incorporated on April 13, 2022, <strong>Shubhakruth Medical Genetics Private Limited</strong> was founded with a clear mission: to make advanced molecular genetics, precision genomic diagnostics, and specialized genetic counseling accessible, accurate, and actionable.
+          </p>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+            Incubated at the prestigious <strong>Vignan Technology Business Incubator (VFSTR TBI Council)</strong> and operating from Chinagadili Health City opposite Q1 Hospital in Visakhapatnam, SMGPL serves as a key bridge between complex genomic science and personalized patient care.
+          </p>
+          
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="p-4 bg-brand-light rounded-2xl border border-gray-100">
+              <h4 class="text-sm font-bold text-brand-black flex items-center gap-1.5">
+                <i data-lucide="users" class="w-4 h-4 text-brand-orange"></i>
+                <span>Our Leadership</span>
+              </h4>
+              <p class="text-xs text-gray-500 mt-1">Led by Directors Chandramma Allu and Naga Simhadri Allu with expert clinical geneticists.</p>
+            </div>
+            <div class="p-4 bg-brand-light rounded-2xl border border-gray-100">
+              <h4 class="text-sm font-bold text-brand-black flex items-center gap-1.5">
+                <i data-lucide="building-2" class="w-4 h-4 text-brand-orange"></i>
+                <span>Incubator Network</span>
+              </h4>
+              <p class="text-xs text-gray-500 mt-1">Accelerated by VFSTR TBI Council for health-tech innovation and translational biology.</p>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="/about" class="inline-flex items-center gap-2 text-brand-orange font-bold text-sm hover:text-brand-accent transition">
+              <span>Read our full story, leadership, and vision</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Core Clinical Pillars Section -->
+  <section class="py-20 bg-brand-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange bg-brand-tint px-3.5 py-1 rounded-full border border-orange-200">Our Clinical Specialties</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-black mt-3 tracking-tight">Precision Diagnostics for Every Life Stage</h2>
+        <p class="text-gray-600 text-sm sm:text-base mt-3">From early non-invasive prenatal screening to complex exome sequencing for undiagnosed pediatric syndromes and somatic cancer management.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1: Exome & Rare Disease -->
+        <div class="service-card bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-1.5 flex flex-col justify-between" data-test="genetic-testing">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-bold text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+              <i data-lucide="dna" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-black group-hover:text-brand-orange transition-colors mb-2">Whole & Clinical Exome</h3>
+            <p class="text-xs text-gray-600 leading-relaxed mb-4">High-depth sequencing of over 20,000 coding genes to detect causative variants in neurodevelopmental delays, metabolic disorders, and rare syndromic diseases.</p>
+          </div>
+          <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+            <span class="text-gray-500 font-medium">TAT: 14-18 Days</span>
+            <a href="/services#wes" class="text-brand-orange font-bold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+              <span>Details</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Prenatal & NIPT -->
+        <div class="service-card bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-1.5 flex flex-col justify-between" data-test="prenatal-screening">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-bold text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+              <i data-lucide="baby" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-black group-hover:text-brand-orange transition-colors mb-2">Prenatal & NIPT</h3>
+            <p class="text-xs text-gray-600 leading-relaxed mb-4">Safe cell-free fetal DNA screening for Trisomy 21, 18, 13, sex chromosomal aneuploidies, and microdeletions from 9+ weeks with >99% sensitivity.</p>
+          </div>
+          <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+            <span class="text-gray-500 font-medium">TAT: 7-9 Days</span>
+            <a href="/services#nipt" class="text-brand-orange font-bold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+              <span>Details</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Hereditary Oncology -->
+        <div class="service-card bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-1.5 flex flex-col justify-between" data-test="oncology-genetics">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-bold text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+              <i data-lucide="microscope" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-black group-hover:text-brand-orange transition-colors mb-2">Hereditary Oncology</h3>
+            <p class="text-xs text-gray-600 leading-relaxed mb-4">Comprehensive gene panels (BRCA1/2, Lynch syndrome, TP53) and somatic tumor profiling to evaluate familial cancer risk and guide targeted therapies.</p>
+          </div>
+          <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+            <span class="text-gray-500 font-medium">TAT: 10-14 Days</span>
+            <a href="/services#cancer" class="text-brand-orange font-bold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+              <span>Details</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4: Carrier Screening -->
+        <div class="service-card bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-1.5 flex flex-col justify-between" data-test="carrier-screening">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-bold text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+              <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-black group-hover:text-brand-orange transition-colors mb-2">Couple Carrier Screening</h3>
+            <p class="text-xs text-gray-600 leading-relaxed mb-4">Pre-marital and preconception screening of 500+ recessive and X-linked genes (Thalassemia, SMA, CFTR) to identify risks before planning pregnancy.</p>
+          </div>
+          <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+            <span class="text-gray-500 font-medium">TAT: 12-15 Days</span>
+            <a href="/services#carrier" class="text-brand-orange font-bold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+              <span>Details</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 text-center">
+        <a href="/test-catalog" class="inline-flex items-center gap-2 px-8 py-3.5 bg-brand-black hover:bg-gray-800 text-white font-bold text-sm rounded-xl transition shadow">
+          <span>View Full Catalog of 30+ Genetic Tests</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-brand-orange"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LABORATORY QUALITY PIPELINE - SPECIMEN JOURNEY & TURNAROUND TRACKER (STEP PROGRESSION CARDS) -->
+  <section class="py-20 bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange bg-brand-tint px-3.5 py-1 rounded-full border border-orange-200">Laboratory Quality Pipeline</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-black mt-3">Interactive Specimen Journey & Turnaround Tracker</h2>
+        <p class="text-gray-600 text-xs sm:text-sm mt-2">Click any stage below to inspect our automated cold-chain logistics, extraction thresholds, NGS depth, and ACMG clinical sign-off.</p>
+      </div>
+
+      <!-- 6 Horizontal Step Progression Cards (with Connector Arrows) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 items-stretch relative mb-10">
+        
+        <!-- Step 01 -->
+        <div onclick="window.selectSpecimenStep(0)" class="specimen-step-card active cursor-pointer bg-white rounded-3xl p-5 border-2 border-brand-orange shadow-xl ring-4 ring-brand-orange/15 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between relative group" data-step="0">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-brand-orange text-white flex items-center justify-center font-bold shadow-md shadow-orange-500/20 transition-all">
+                <i data-lucide="truck" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-brand-tint text-brand-orange text-[11px] font-extrabold rounded-full uppercase tracking-wider border border-orange-200 transition-all">
+                STEP 01
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                Cold-Chain Accessioning
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                Dual-barcode intake and temperature tracking at Vizag central intake.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-orange-50 text-brand-orange text-[10px] sm:text-[11px] font-bold border border-orange-200 transition-all">
+              <i data-lucide="clock" class="w-3.5 h-3.5 shrink-0"></i>
+              <span>24/7 Logistics & LIMS</span>
+            </div>
+          </div>
+          <div class="hidden xl:flex absolute -right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-gray-200 text-gray-400 shadow-md items-center justify-center z-20 pointer-events-none group-hover:text-brand-orange group-hover:border-brand-orange transition">
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </div>
+        </div>
+
+        <!-- Step 02 -->
+        <div onclick="window.selectSpecimenStep(1)" class="specimen-step-card cursor-pointer bg-white rounded-3xl p-5 border-2 border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange flex flex-col justify-between relative group" data-step="1">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-gray-100 text-gray-700 flex items-center justify-center font-bold transition-all group-hover:bg-orange-50 group-hover:text-brand-orange">
+                <i data-lucide="flask-conical" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-gray-100 text-gray-600 text-[11px] font-bold rounded-full uppercase tracking-wider border border-gray-200/60 transition-all">
+                STEP 02
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                Extraction & Qubit QC
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                Magnetic-bead isolation with Qubit 4 fluorometer quantification.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-gray-50 text-gray-600 text-[10px] sm:text-[11px] font-semibold border border-gray-200/60 transition-all">
+              <i data-lucide="zap" class="w-3.5 h-3.5 shrink-0 text-brand-orange"></i>
+              <span>>99.5% Nucleic Purity</span>
+            </div>
+          </div>
+          <div class="hidden xl:flex absolute -right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-gray-200 text-gray-400 shadow-md items-center justify-center z-20 pointer-events-none group-hover:text-brand-orange group-hover:border-brand-orange transition">
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div onclick="window.selectSpecimenStep(2)" class="specimen-step-card cursor-pointer bg-white rounded-3xl p-5 border-2 border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange flex flex-col justify-between relative group" data-step="2">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-gray-100 text-gray-700 flex items-center justify-center font-bold transition-all group-hover:bg-orange-50 group-hover:text-brand-orange">
+                <i data-lucide="dna" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-gray-100 text-gray-600 text-[11px] font-bold rounded-full uppercase tracking-wider border border-gray-200/60 transition-all">
+                STEP 03
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                Next-Gen Sequencing
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                Hybrid-capture paired-end flow cell runs with Q30 > 85% fidelity.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-gray-50 text-gray-600 text-[10px] sm:text-[11px] font-semibold border border-gray-200/60 transition-all">
+              <i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0 text-brand-orange"></i>
+              <span>100X Exome / 20M Reads</span>
+            </div>
+          </div>
+          <div class="hidden xl:flex absolute -right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-gray-200 text-gray-400 shadow-md items-center justify-center z-20 pointer-events-none group-hover:text-brand-orange group-hover:border-brand-orange transition">
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </div>
+        </div>
+
+        <!-- Step 04 -->
+        <div onclick="window.selectSpecimenStep(3)" class="specimen-step-card cursor-pointer bg-white rounded-3xl p-5 border-2 border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange flex flex-col justify-between relative group" data-step="3">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-gray-100 text-gray-700 flex items-center justify-center font-bold transition-all group-hover:bg-orange-50 group-hover:text-brand-orange">
+                <i data-lucide="binary" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-gray-100 text-gray-600 text-[11px] font-bold rounded-full uppercase tracking-wider border border-gray-200/60 transition-all">
+                STEP 04
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                Bioinformatics Pipeline
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                Automated FASTQ QC, GRCh38 mapping & GATK4 variant calling.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-gray-50 text-gray-600 text-[10px] sm:text-[11px] font-semibold border border-gray-200/60 transition-all">
+              <i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0 text-brand-orange"></i>
+              <span>BWA-MEM + GATK 4.0</span>
+            </div>
+          </div>
+          <div class="hidden xl:flex absolute -right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-gray-200 text-gray-400 shadow-md items-center justify-center z-20 pointer-events-none group-hover:text-brand-orange group-hover:border-brand-orange transition">
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </div>
+        </div>
+
+        <!-- Step 05 -->
+        <div onclick="window.selectSpecimenStep(4)" class="specimen-step-card cursor-pointer bg-white rounded-3xl p-5 border-2 border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange flex flex-col justify-between relative group" data-step="4">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-gray-100 text-gray-700 flex items-center justify-center font-bold transition-all group-hover:bg-orange-50 group-hover:text-brand-orange">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-gray-100 text-gray-600 text-[11px] font-bold rounded-full uppercase tracking-wider border border-gray-200/60 transition-all">
+                STEP 05
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                ACMG Variant Curation
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                5-tier pathogenicity scoring, gnomAD filtering & REVEL predictors.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-gray-50 text-gray-600 text-[10px] sm:text-[11px] font-semibold border border-gray-200/60 transition-all">
+              <i data-lucide="award" class="w-3.5 h-3.5 shrink-0 text-brand-orange"></i>
+              <span>ACMG 5-Tier Criteria</span>
+            </div>
+          </div>
+          <div class="hidden xl:flex absolute -right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-gray-200 text-gray-400 shadow-md items-center justify-center z-20 pointer-events-none group-hover:text-brand-orange group-hover:border-brand-orange transition">
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </div>
+        </div>
+
+        <!-- Step 06 -->
+        <div onclick="window.selectSpecimenStep(5)" class="specimen-step-card cursor-pointer bg-white rounded-3xl p-5 border-2 border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange flex flex-col justify-between relative group" data-step="5">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <div class="step-icon-box w-12 h-12 rounded-2xl bg-gray-100 text-gray-700 flex items-center justify-center font-bold transition-all group-hover:bg-orange-50 group-hover:text-brand-orange">
+                <i data-lucide="stethoscope" class="w-5 h-5"></i>
+              </div>
+              <span class="step-pill px-3 py-1 bg-gray-100 text-gray-600 text-[11px] font-bold rounded-full uppercase tracking-wider border border-gray-200/60 transition-all">
+                STEP 06
+              </span>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-sm font-extrabold text-brand-black group-hover:text-brand-orange transition-colors">
+                MD Clinical Sign-Off
+              </h3>
+              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed">
+                Board-certified clinical review & complimentary genetic counseling.
+              </p>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-100">
+            <div class="step-footer-pill flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-gray-50 text-gray-600 text-[10px] sm:text-[11px] font-semibold border border-gray-200/60 transition-all">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5 shrink-0 text-brand-orange"></i>
+              <span>MD Verified & Signed</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dynamic Stage Detail Box -->
+      <div id="specimen-step-detail">
+        <div class="bg-gradient-to-r from-gray-900 via-brand-black to-gray-900 text-white p-6 sm:p-8 rounded-3xl relative overflow-hidden shadow-2xl border border-gray-800">
+          <div class="absolute -top-24 -right-24 w-80 h-80 bg-brand-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+          
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4 pb-4 border-b border-gray-800 relative z-10">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-brand-orange flex items-center justify-center text-white shadow-lg shadow-orange-500/30 shrink-0">
+                <i data-lucide="truck" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-brand-orange/20 text-brand-orange text-[10px] font-extrabold uppercase tracking-wider border border-brand-orange/30">Stage 1 of 6 Protocol</span>
+                  <span class="text-xs text-gray-400 font-mono hidden md:inline">LIMS Pipeline Step 01</span>
+                </div>
+                <h4 class="text-lg sm:text-xl font-black text-white mt-1">1. Cold-Chain Collection & Ingestion</h4>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 bg-white/10 rounded-xl text-xs font-mono text-gray-300 border border-white/10 flex items-center gap-1.5">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-orange"></i>
+                <span>NABL Quality Gate 1</span>
+              </span>
+            </div>
+          </div>
+
+          <p class="text-xs font-mono text-brand-orange mb-2 relative z-10">Streck BCT / EDTA Whole Blood / Tissue Barcoding</p>
+          <p class="text-xs sm:text-sm text-gray-300 leading-relaxed mb-6 max-w-4xl relative z-10">Samples are received at Health City Vizag central accessioning with dual-barcode verification, temperature logging (4°C / Room Temp), and LIMS electronic requisition matching.</p>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 relative z-10">
+            <div class="bg-gray-800/80 backdrop-blur-sm p-3.5 rounded-2xl border border-gray-700/80 flex items-center gap-2.5">
+              <div class="w-6 h-6 rounded-lg bg-brand-orange/20 text-brand-orange flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-200">Dual-Barcode Verification</span>
+            </div>
+            <div class="bg-gray-800/80 backdrop-blur-sm p-3.5 rounded-2xl border border-gray-700/80 flex items-center gap-2.5">
+              <div class="w-6 h-6 rounded-lg bg-brand-orange/20 text-brand-orange flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-200">Temperature Integrity Check</span>
+            </div>
+            <div class="bg-gray-800/80 backdrop-blur-sm p-3.5 rounded-2xl border border-gray-700/80 flex items-center gap-2.5">
+              <div class="w-6 h-6 rounded-lg bg-brand-orange/20 text-brand-orange flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-200">Same-Day LIMS Registration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. Reagents & Diagnostic Kits Feature Banner (BRDTK Background) -->
+  <section class="relative py-20 lg:py-24 bg-brand-black overflow-hidden border-y border-gray-800 text-white">
+    <!-- Background Image with Clean Scrim for Full Visibility of Test Kits & Lab Equipment -->
+    <div class="absolute inset-0 z-0 select-none pointer-events-none">
+      <img src="assets/images/BRDTK.png" alt="Biochemistry Reagents & Diagnostic Test Kits" class="w-full h-full object-cover object-center brightness-105 contrast-105">
+      <!-- Gradient: Dark on left so text is 100% sharp and readable, completely clear/transparent on center and right so test kit boxes, pipettes, and reagents are brilliantly visible! -->
+      <div class="absolute inset-0 bg-gradient-to-r from-black/95 via-black/80 via-40% to-black/20"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/50 lg:hidden"></div>
+      <div class="absolute -top-24 -left-24 w-96 h-96 bg-brand-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex items-center gap-2.5 flex-wrap">
+            <span class="px-3.5 py-1.5 rounded-full bg-brand-orange text-white text-xs font-extrabold uppercase tracking-wider shadow-md">B2B Clinical Diagnostics Supply</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-black/60 text-orange-200 text-xs font-bold backdrop-blur-md border border-orange-500/30">ISO 13485 & NABL Ready</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-md">
+            Biochemistry Reagents & <br class="hidden sm:inline">
+            <span class="text-brand-orange">Diagnostic Test Kits</span>
+          </h2>
+
+          <p class="text-gray-200 text-sm sm:text-base leading-relaxed max-w-2xl font-medium drop-shadow">
+            In addition to clinical diagnostics, SMGPL is a verified manufacturer and distributor of high-grade molecular biology reagents, magnetic-bead DNA/RNA extraction kits, 2X PCR master mixes, and viral transport media for research institutes, diagnostic laboratories, and hospital pathology centers across India.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="/reagents-kits" class="px-8 py-4 bg-brand-orange hover:bg-brand-accent text-white font-extrabold text-xs sm:text-sm rounded-full transition duration-200 shadow-xl hover:shadow-orange-500/40 flex items-center gap-2.5 transform hover:-translate-y-0.5">
+              <i data-lucide="calculator" class="w-4 h-4"></i>
+              <span>Interactive Volume Calculator & RFQ</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+            <a href="/contact" class="px-7 py-4 bg-black/50 hover:bg-white/10 text-white font-bold text-xs sm:text-sm rounded-full transition duration-200 backdrop-blur-md border border-white/30 flex items-center gap-2 transform hover:-translate-y-0.5 shadow-lg">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-orange"></i>
+              <span>Request Institutional Bulk Pricing</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Translucent Glass Quality Benchmarks Card (lets BRDTK image shine behind it) -->
+        <div class="lg:col-span-5 backdrop-blur-xl bg-black/55 border border-white/20 rounded-3xl p-6 sm:p-8 text-xs space-y-4 shadow-2xl">
+          <div class="flex items-center gap-2.5 pb-3 border-b border-white/15">
+            <div class="w-9 h-9 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-brand-orange flex items-center justify-center">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="font-extrabold text-white uppercase tracking-wider text-xs block">Quality Benchmarks</span>
+              <span class="text-[10px] text-gray-400">Validated Molecular Grade Supply</span>
+            </div>
+          </div>
+          
+          <div class="space-y-3 pt-1">
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-orange/40 transition">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>
+              <span class="text-gray-100 font-semibold text-xs">ISO 13485 & NABL-grade Quality Standards</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-orange/40 transition">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>
+              <span class="text-gray-100 font-semibold text-xs">Ultra-pure PCR Master Mixes & Enzymes</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-orange/40 transition">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>
+              <span class="text-gray-100 font-semibold text-xs">Magnetic-Bead & Spin Column Extraction Kits</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-orange/40 transition">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>
+              <span class="text-gray-100 font-semibold text-xs">Pan-India Cold-Chain Express Logistics</span>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="/reagents-kits" class="w-full py-3 bg-brand-orange/20 hover:bg-brand-orange text-brand-orange hover:text-white border border-brand-orange/40 font-bold rounded-xl transition flex items-center justify-center gap-2 text-xs">
+              <span>Explore All Reagent Formulations</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- REFERENCE 3: THE JOURNEY OF SHUBHAKRUTH (SINEWAVE TIMELINE) -->
+  <section class="journey-section-wrapper py-24 border-t border-gray-200 relative overflow-hidden">
+    <!-- Subtle Background Elements -->
+    <div class="absolute top-10 right-10 hidden lg:block">
+      <span class="journey-script-tag">Genomics for a healthier tomorrow</span>
+    </div>
+    <div class="absolute bottom-6 left-8 hidden lg:block opacity-40">
+      <div class="w-32 h-32 rounded-full bg-orange-100/50 filter blur-xl absolute -left-6 -bottom-6"></div>
+      <p class="text-[10px] font-bold text-gray-400 tracking-[0.2em] leading-relaxed uppercase">
+        PREDICT<br>PREVENT<br>TREAT<br>DISEASE
+      </p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Section Title -->
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange bg-brand-tint px-4 py-1.5 rounded-full border border-orange-200">Our Milestones</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-black mt-3">The Journey of <span class="text-brand-orange">Shubhakruth</span></h2>
+        <p class="text-gray-600 text-xs sm:text-sm mt-2">From a vision in Visakhapatnam to advancing genomic healthcare across India.</p>
+      </div>
+
+      <!-- Desktop Sinewave DNA Timeline -->
+      <div class="hidden lg:block relative py-8">
+        <!-- SVG Sinewave Track -->
+        <svg class="w-full h-32 absolute top-1/2 -translate-y-1/2 left-0 pointer-events-none z-0" viewBox="0 0 1000 120" preserveAspectRatio="none" fill="none">
+          <path d="M 50,60 C 175,10 175,110 300,60 C 425,10 425,110 550,60 C 675,10 675,110 800,60 C 925,10 925,110 980,60" stroke="#CBD5E1" stroke-width="2.5" stroke-dasharray="6 6" fill="none" opacity="0.6"/>
+          <path d="M 50,60 C 175,110 175,10 300,60 C 425,110 425,10 550,60 C 675,110 675,10 800,60 C 925,110 925,10 980,60" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="3 3" fill="none" opacity="0.4"/>
+        </svg>
+
+        <!-- 4 Milestone Grid with alternating top/bottom cards and central nodes -->
+        <div class="grid grid-cols-4 gap-6 relative z-10">
+          
+          <!-- Station 1: 2022 (Top Card) -->
+          <div class="flex flex-col items-center">
+            <!-- Top Card -->
+            <div class="journey-card w-full mb-8">
+              <div class="w-11 h-11 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center mb-3">
+                <i data-lucide="building-2" class="w-5 h-5"></i>
+              </div>
+              <span class="text-[11px] font-extrabold text-brand-orange uppercase tracking-wider block">April 13, 2022</span>
+              <h3 class="text-base font-extrabold text-brand-black mt-1">Company Incorporation</h3>
+              <p class="text-xs text-gray-600 mt-2 leading-relaxed">Incorporated as Shubhakruth Medical Genetics Private Limited in Visakhapatnam to establish high-precision genetics diagnostics.</p>
+              <span class="inline-block mt-3 px-3 py-0.5 rounded-full bg-orange-50 text-brand-orange text-[10px] font-extrabold uppercase tracking-wider border border-orange-200">A Vision Begins</span>
+            </div>
+
+            <!-- Vertical Connector -->
+            <div class="w-0.5 h-8 bg-brand-orange"></div>
+
+            <!-- Central Node Pin -->
+            <div class="w-8 h-8 rounded-full bg-brand-orange border-4 border-white shadow-lg flex items-center justify-center text-white my-1">
+              <div class="w-2 h-2 rounded-full bg-white"></div>
+            </div>
+            <span class="text-xs font-bold text-brand-orange mt-2">2022</span>
+
+            <!-- Bottom spacer -->
+            <div class="h-44"></div>
+          </div>
+
+          <!-- Station 2: 2022 - 2023 (Bottom Card) -->
+          <div class="flex flex-col items-center">
+            <!-- Top spacer -->
+            <div class="h-44"></div>
+            
+            <span class="text-xs font-bold text-purple-600 mb-2">2022 – 2023</span>
+            <!-- Central Node Pin -->
+            <div class="w-8 h-8 rounded-full bg-purple-600 border-4 border-white shadow-lg flex items-center justify-center text-white my-1">
+              <div class="w-2 h-2 rounded-full bg-white"></div>
+            </div>
+
+            <!-- Vertical Connector -->
+            <div class="w-0.5 h-8 bg-purple-600"></div>
+
+            <!-- Bottom Card -->
+            <div class="journey-card w-full mt-8">
+              <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center mb-3">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+              </div>
+              <span class="text-[11px] font-extrabold text-purple-600 uppercase tracking-wider block">2022 – 2023</span>
+              <h3 class="text-base font-extrabold text-brand-black mt-1">VFSTR TBI Council Incubation</h3>
+              <p class="text-xs text-gray-600 mt-2 leading-relaxed">Incubated at Vignan Technology Business Incubator to accelerate diagnostic innovation and academic clinical collaboration.</p>
+              <span class="inline-block mt-3 px-3 py-0.5 rounded-full bg-purple-50 text-purple-600 text-[10px] font-extrabold uppercase tracking-wider border border-purple-200">Innovation Takes Flight</span>
+            </div>
+          </div>
+
+          <!-- Station 3: 2023 - 2024 (Top Card) -->
+          <div class="flex flex-col items-center">
+            <!-- Top Card -->
+            <div class="journey-card w-full mb-8">
+              <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-500 flex items-center justify-center mb-3">
+                <i data-lucide="flask-conical" class="w-5 h-5"></i>
+              </div>
+              <span class="text-[11px] font-extrabold text-rose-500 uppercase tracking-wider block">2023 – 2024</span>
+              <h3 class="text-base font-extrabold text-brand-black mt-1">Health City Central Facility Launch</h3>
+              <p class="text-xs text-gray-600 mt-2 leading-relaxed">Established state-of-the-art genomics laboratory in Chinagadili Health City, Visakhapatnam opposite Q1 Hospital.</p>
+              <span class="inline-block mt-3 px-3 py-0.5 rounded-full bg-rose-50 text-rose-500 text-[10px] font-extrabold uppercase tracking-wider border border-rose-200">From Vision to Impact</span>
+            </div>
+
+            <!-- Vertical Connector -->
+            <div class="w-0.5 h-8 bg-rose-500"></div>
+
+            <!-- Central Node Pin -->
+            <div class="w-8 h-8 rounded-full bg-rose-500 border-4 border-white shadow-lg flex items-center justify-center text-white my-1">
+              <div class="w-2 h-2 rounded-full bg-white"></div>
+            </div>
+            <span class="text-xs font-bold text-rose-500 mt-2">2023 – 2024</span>
+
+            <!-- Bottom spacer -->
+            <div class="h-44"></div>
+          </div>
+
+          <!-- Station 4: 2024 & Beyond (Bottom Card) -->
+          <div class="flex flex-col items-center">
+            <!-- Top spacer -->
+            <div class="h-44"></div>
+
+            <span class="text-xs font-bold text-emerald-600 mb-2">2024 & Beyond</span>
+            <!-- Central Node Pin -->
+            <div class="w-8 h-8 rounded-full bg-emerald-600 border-4 border-white shadow-lg flex items-center justify-center text-white my-1">
+              <div class="w-2 h-2 rounded-full bg-white"></div>
+            </div>
+
+            <!-- Vertical Connector -->
+            <div class="w-0.5 h-8 bg-emerald-600"></div>
+
+            <!-- Bottom Card -->
+            <div class="journey-card w-full mt-8">
+              <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-3">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+              <span class="text-[11px] font-extrabold text-emerald-600 uppercase tracking-wider block">2024 & Beyond</span>
+              <h3 class="text-base font-extrabold text-brand-black mt-1">Pan-India Expansion & Reagents Division</h3>
+              <p class="text-xs text-gray-600 mt-2 leading-relaxed">Expanded clinical diagnostic footprint across 500+ hospital partners and established B2B supply of molecular biochemistry reagents and PCR kits.</p>
+              <span class="inline-block mt-3 px-3 py-0.5 rounded-full bg-emerald-50 text-emerald-600 text-[10px] font-extrabold uppercase tracking-wider border border-emerald-200">A Healthier India Ahead</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Vertical Timeline Fallback -->
+      <div class="lg:hidden space-y-6">
+        <!-- Milestone 1 -->
+        <div class="journey-card border-l-4 border-l-brand-orange">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-9 h-9 rounded-lg bg-orange-100 text-brand-orange flex items-center justify-center">
+              <i data-lucide="building-2" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-brand-orange uppercase">April 13, 2022</span>
+              <h3 class="text-sm font-bold text-brand-black">Company Incorporation</h3>
+            </div>
+          </div>
+          <p class="text-xs text-gray-600 leading-relaxed">Incorporated as Shubhakruth Medical Genetics Private Limited in Visakhapatnam to establish high-precision genetics diagnostics.</p>
+          <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-orange-50 text-brand-orange text-[9px] font-extrabold uppercase border border-orange-200">A Vision Begins</span>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="journey-card border-l-4 border-l-purple-600">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-9 h-9 rounded-lg bg-purple-100 text-purple-600 flex items-center justify-center">
+              <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-purple-600 uppercase">2022 – 2023</span>
+              <h3 class="text-sm font-bold text-brand-black">VFSTR TBI Council Incubation</h3>
+            </div>
+          </div>
+          <p class="text-xs text-gray-600 leading-relaxed">Incubated at Vignan Technology Business Incubator to accelerate diagnostic innovation and academic clinical collaboration.</p>
+          <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-purple-50 text-purple-600 text-[9px] font-extrabold uppercase border border-purple-200">Innovation Takes Flight</span>
+        </div>
+
+        <!-- Milestone 3 -->
+        <div class="journey-card border-l-4 border-l-rose-500">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-9 h-9 rounded-lg bg-rose-100 text-rose-500 flex items-center justify-center">
+              <i data-lucide="flask-conical" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-rose-500 uppercase">2023 – 2024</span>
+              <h3 class="text-sm font-bold text-brand-black">Health City Central Facility Launch</h3>
+            </div>
+          </div>
+          <p class="text-xs text-gray-600 leading-relaxed">Established state-of-the-art genomics laboratory in Chinagadili Health City, Visakhapatnam opposite Q1 Hospital.</p>
+          <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-500 text-[9px] font-extrabold uppercase border border-rose-200">From Vision to Impact</span>
+        </div>
+
+        <!-- Milestone 4 -->
+        <div class="journey-card border-l-4 border-l-emerald-600">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-emerald-600 uppercase">2024 & Beyond</span>
+              <h3 class="text-sm font-bold text-brand-black">Pan-India Expansion & Reagents Division</h3>
+            </div>
+          </div>
+          <p class="text-xs text-gray-600 leading-relaxed">Expanded clinical diagnostic footprint across 500+ hospital partners and established B2B supply of molecular biochemistry reagents and PCR kits.</p>
+          <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-600 text-[9px] font-extrabold uppercase border border-emerald-200">A Healthier India Ahead</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. Testimonials Carousel Section -->
+  <section class="py-20 bg-brand-light border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-orange bg-brand-tint px-3.5 py-1 rounded-full border border-orange-200">Testimonials</span>
+          <h2 class="text-3xl font-extrabold text-brand-black mt-3">Trusted by Doctors & Families</h2>
+        </div>
+        <div class="flex items-center gap-3 mt-4 md:mt-0">
+          <button id="prevTestimonial" class="p-3 bg-white hover:bg-gray-100 text-brand-black rounded-xl border border-gray-200 shadow-sm transition" aria-label="Previous testimonial">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <button id="nextTestimonial" class="p-3 bg-brand-orange hover:bg-brand-accent text-white rounded-xl shadow-md transition" aria-label="Next testimonial">
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Card 1 -->
+        <div id="testimonial-card-1" class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm transition-opacity duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex text-amber-400 gap-1">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="testimonial-quote-text text-sm sm:text-base text-gray-700 italic leading-relaxed">
+              "The team at Shubhakruth Medical Genetics guided us with care and clarity. Their testing and genetic counselling gave our family confidence for our next steps."
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-gray-100">
+            <p class="testimonial-author text-xs font-bold text-brand-black uppercase tracking-wider">A Grateful Parent, Visakhapatnam</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div id="testimonial-card-2" class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm transition-opacity duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex text-amber-400 gap-1">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="testimonial-quote-text text-sm sm:text-base text-gray-700 italic leading-relaxed">
+              "Reliable reports, stringent ACMG variant classification, and swift turnaround time. SMGPL is an indispensable clinical partner in precision genetics."
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-gray-100">
+            <p class="testimonial-author text-xs font-bold text-brand-black uppercase tracking-wider">Senior Pediatrician & Neonatologist, Visakhapatnam</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. REFERENCE 1: FREQUENTLY ASKED QUESTIONS SECTION -->
+  <section class="faq-section-wrapper py-24 border-t border-blue-100 relative">
+    <!-- DNA Watermark accents -->
+    <div class="faq-dna-watermark-left hidden lg:block">
+      <svg viewBox="0 0 100 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-blue-500 stroke-current stroke-1 opacity-40">
+        <path d="M10,0 C80,50 80,100 10,150 C80,200 80,250 10,300" stroke-dasharray="4 4" stroke-width="2"/>
+        <path d="M90,0 C20,50 20,100 90,150 C20,200 20,250 90,300" stroke-dasharray="4 4" stroke-width="2"/>
+        <line x1="10" y1="30" x2="90" y2="30" stroke-width="1.5"/>
+        <line x1="30" y1="75" x2="70" y2="75" stroke-width="1.5"/>
+        <line x1="10" y1="120" x2="90" y2="120" stroke-width="1.5"/>
+        <line x1="10" y1="180" x2="90" y2="180" stroke-width="1.5"/>
+        <line x1="30" y1="225" x2="70" y2="225" stroke-width="1.5"/>
+        <line x1="10" y1="270" x2="90" y2="270" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div class="faq-dna-watermark-right hidden lg:block">
+      <svg viewBox="0 0 100 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-blue-500 stroke-current stroke-1 opacity-40">
+        <path d="M10,0 C80,50 80,100 10,150 C80,200 80,250 10,300" stroke-dasharray="4 4" stroke-width="2"/>
+        <path d="M90,0 C20,50 20,100 90,150 C20,200 20,250 90,300" stroke-dasharray="4 4" stroke-width="2"/>
+        <line x1="10" y1="30" x2="90" y2="30" stroke-width="1.5"/>
+        <line x1="30" y1="75" x2="70" y2="75" stroke-width="1.5"/>
+        <line x1="10" y1="120" x2="90" y2="120" stroke-width="1.5"/>
+        <line x1="10" y1="180" x2="90" y2="180" stroke-width="1.5"/>
+        <line x1="30" y1="225" x2="70" y2="225" stroke-width="1.5"/>
+        <line x1="10" y1="270" x2="90" y2="270" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Cursive Left Floating note -->
+    <div class="absolute left-8 top-1/2 -translate-y-1/2 hidden xl:block -rotate-12">
+      <span class="font-script text-2xl text-blue-400/80">Answers<br>for a healthier<br>tomorrow</span>
+    </div>
+
+    <!-- Top Right Corner Badge -->
+    <div class="absolute top-8 right-8 hidden md:block text-right">
+      <p class="text-[11px] font-bold text-slate-400 tracking-[0.25em] uppercase">GENOMICS<br>FOR A BRIGHTER<br>TOMORROW</p>
+      <div class="w-12 h-0.5 bg-blue-300 ml-auto mt-2"></div>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-blue-100/80 text-blue-600 border border-blue-200 text-xs font-bold uppercase tracking-widest mb-4">
+          <i data-lucide="zap" class="w-3.5 h-3.5 fill-blue-600"></i>
+          <span>Instant Answers</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Frequently Asked <span class="text-blue-600">Questions</span>
+        </h2>
+        <p class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed">
+          Find quick answers about our tests, sample collection, reports, and support services.<br class="hidden sm:inline"> Search or browse by category to get the information you need.
+        </p>
+      </div>
+
+      <!-- FAQ Search Bar with circular arrow button -->
+      <div class="max-w-2xl mx-auto mb-8">
+        <div class="faq-search-box flex items-center pl-5 pr-2 py-2">
+          <i data-lucide="search" class="w-5 h-5 text-slate-400 shrink-0 mr-3"></i>
+          <input type="text" id="faqSearchInput" placeholder="Search questions (e.g. sample type, turnaround time, NIPT, counseling...)" class="w-full bg-transparent text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none">
+          <button class="w-9 h-9 rounded-full bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shrink-0 shadow transition ml-2" aria-label="Search FAQ">
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- FAQ Category Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10">
+        <button data-category="all" class="faq-cat-btn active">
+          <i data-lucide="layout-grid" class="w-4 h-4"></i>
+          <span>All Topics</span>
+        </button>
+        <button data-category="patients" class="faq-cat-btn">
+          <i data-lucide="users" class="w-4 h-4 text-blue-500"></i>
+          <span>For Patients & Families</span>
+        </button>
+        <button data-category="clinicians" class="faq-cat-btn">
+          <i data-lucide="stethoscope" class="w-4 h-4 text-blue-500"></i>
+          <span>For Doctors & Clinics</span>
+        </button>
+        <button data-category="reagents" class="faq-cat-btn">
+          <i data-lucide="flask-conical" class="w-4 h-4 text-blue-500"></i>
+          <span>Reagents & Kits</span>
+        </button>
+      </div>
+
+      <!-- FAQ Accordion List Matching Reference 1 -->
+      <div class="space-y-4">
+        
+        <!-- FAQ Item 1 (Red Droplet) -->
+        <div data-category="patients" class="faq-card">
+          <div class="faq-card-header">
+            <div class="flex items-center gap-4">
+              <div class="faq-badge-icon bg-rose-100 text-rose-500">
+                <i data-lucide="droplet" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-xs sm:text-sm text-slate-900 pr-2">What type of sample is required for Whole Exome Sequencing (WES) or NIPT?</h3>
+            </div>
+            <i data-lucide="chevron-down" class="faq-chevron-icon w-5 h-5 text-slate-400 shrink-0 transition-transform"></i>
+          </div>
+          <div class="faq-card-content">
+            <div class="px-6 pb-6 pt-1 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100">
+              For Whole Exome Sequencing (WES), 3–5 ml of whole blood collected in a standard purple-top EDTA tube is standard. For Non-Invasive Prenatal Testing (NIPT), a maternal blood sample (usually 10 ml) collected in a cell-free DNA (cfDNA) tube is required.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 (Green DNA) -->
+        <div data-category="clinicians" class="faq-card">
+          <div class="faq-card-header">
+            <div class="flex items-center gap-4">
+              <div class="faq-badge-icon bg-emerald-100 text-emerald-600">
+                <i data-lucide="dna" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-xs sm:text-sm text-slate-900 pr-2">How are genomic variants classified and validated in the final report?</h3>
+            </div>
+            <i data-lucide="chevron-down" class="faq-chevron-icon w-5 h-5 text-slate-400 shrink-0 transition-transform"></i>
+          </div>
+          <div class="faq-card-content">
+            <div class="px-6 pb-6 pt-1 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100">
+              All variants are curated strictly adhering to the 5-tier classification framework established by the American College of Medical Genetics and Genomics (ACMG) and AMP guidelines: Pathogenic, Likely Pathogenic, Variant of Uncertain Significance (VUS), Likely Benign, and Benign, cross-referenced with ClinVar, OMIM, and gnomAD.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 (Purple Users) -->
+        <div data-category="patients" class="faq-card">
+          <div class="faq-card-header">
+            <div class="flex items-center gap-4">
+              <div class="faq-badge-icon bg-purple-100 text-purple-600">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-xs sm:text-sm text-slate-900 pr-2">Is genetic counseling included with my diagnostic test?</h3>
+            </div>
+            <i data-lucide="chevron-down" class="faq-chevron-icon w-5 h-5 text-slate-400 shrink-0 transition-transform"></i>
+          </div>
+          <div class="faq-card-content">
+            <div class="px-6 pb-6 pt-1 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100">
+              Yes, Shubhakruth Medical Genetics provides complimentary pre-test and post-test genetic counseling sessions with certified genetic counselors to help families understand their test results, recurrence risks, and proactive medical management.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 (Orange Flask) -->
+        <div data-category="reagents" class="faq-card">
+          <div class="faq-card-header">
+            <div class="flex items-center gap-4">
+              <div class="faq-badge-icon bg-orange-100 text-orange-600">
+                <i data-lucide="flask-conical" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-xs sm:text-sm text-slate-900 pr-2">Can diagnostic laboratories order bulk DNA extraction kits and PCR reagents?</h3>
+            </div>
+            <i data-lucide="chevron-down" class="faq-chevron-icon w-5 h-5 text-slate-400 shrink-0 transition-transform"></i>
+          </div>
+          <div class="faq-card-content">
+            <div class="px-6 pb-6 pt-1 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100">
+              Yes. Our B2B reagents division supplies magnetic bead DNA/RNA extraction kits, 2X master mixes, Taq polymerases, and Streck cfDNA BCT tubes with institutional tiered volume discounts and cold-chain pan-India logistics.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ Section Bottom Bar -->
+      <div class="mt-14 pt-6 border-t border-blue-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-semibold text-slate-400 tracking-wider">
+        <div class="flex items-center gap-2 text-slate-500">
+          <i data-lucide="dna" class="w-4 h-4 text-blue-600"></i>
+          <span>SCIENCE &nbsp;|&nbsp; INSIGHT &nbsp;|&nbsp; BETTER HEALTH</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="w-16 h-px bg-slate-300 hidden sm:inline-block"></span>
+          <span class="text-slate-500 uppercase tracking-widest text-[11px]">GENETIC ANSWERS. BRIGHTER TOMORROWS.</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 9.5 Centre for Learning (CLERT) Highlight -->
+  <section class="py-16 bg-brand-tint/60 border-t border-orange-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-lg border border-orange-100 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-tint text-brand-orange text-xs font-bold">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span>CLERT • LEARN • RESEARCH • INNOVATE • DEVELOP</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black leading-tight">
+            Centre for Learning, Education, Research &amp; Training (CLERT)
+          </h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+            A joint academic and hands-on laboratory training initiative by <strong>Shubhakruth Medical Genetics Pvt. Ltd.</strong> (Medical Genetics &amp; Genomics) and <strong>Dhakshayani Regenerative Medicine Pvt. Ltd.</strong> (Stem Cell &amp; Regenerative Medicine). Offering 1–6 month internships, bioinformatics &amp; wet-lab training, workshops, and UG/PG/PhD dissertation collaborations.
+          </p>
+          <div class="flex flex-wrap gap-2 text-[11px] font-semibold text-gray-700">
+            <span class="px-3 py-1 rounded-lg bg-gray-100">Student &amp; Research Internships</span>
+            <span class="px-3 py-1 rounded-lg bg-gray-100">PCR / qPCR &amp; Cell Culture</span>
+            <span class="px-3 py-1 rounded-lg bg-gray-100">Bioinformatics &amp; CRISPR</span>
+            <span class="px-3 py-1 rounded-lg bg-gray-100">Online • Offline • Hybrid</span>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
+          <a href="/centre-for-learning" class="px-6 py-4 bg-brand-orange hover:bg-brand-accent text-white font-bold text-xs sm:text-sm rounded-xl shadow-md text-center transition flex items-center justify-center gap-2">
+            <span>Explore CLERT Programs</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="/centre-for-learning#clert-apply" class="px-6 py-3.5 bg-gray-900 hover:bg-black text-white font-bold text-xs rounded-xl text-center transition flex items-center justify-center gap-2">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-brand-orange"></i>
+            <span>Apply for Internship</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Visakhapatnam Health City Banner -->
+  <section class="py-16 bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative rounded-3xl overflow-hidden shadow-xl border border-gray-100">
+        <img src="assets/images/vizag-coast-banner.jpg" alt="Visakhapatnam Health City" class="w-full h-72 sm:h-80 object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-transparent flex items-center p-8 sm:p-12 text-white">
+          <div class="max-w-xl space-y-4">
+            <span class="px-3 py-1 bg-brand-orange text-white text-xs font-bold rounded-md uppercase tracking-wider">Local Roots • Global Standards</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">Serving Patients, Hospitals & Clinicians Across Andhra Pradesh</h3>
+            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+              Located conveniently at Deen Dayal Puram, Chinagadili in Health City Visakhapatnam opposite Q1 Hospital, our central genomics hub provides rapid turnaround times and cold-chain sample pick-ups across all districts.
+            </p>
+            <div class="pt-2">
+              <a href="/contact" class="inline-flex items-center gap-2 px-6 py-3 bg-white text-brand-black hover:bg-gray-100 font-bold text-xs rounded-xl transition shadow">
+                <span>Find Directions & Contact Info</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-black text-white pt-16 pb-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800 text-xs leading-relaxed">
+        
+        <!-- Col 1: Brand & Identity -->
+        <div class="lg:col-span-2 space-y-4">
+          <img src="assets/brandkit/Logo.png" alt="Shubhakruth Medical Genetics Pvt. Ltd." class="h-12 sm:h-14 w-auto">
+          <p class="text-gray-400 pr-6">
+            <strong>Shubhakruth Medical Genetics Private Limited</strong> (CIN: U85190AP2022PTC121404). Incorporated on April 13, 2022. Incubated at VFSTR TBI Council, dedicated to delivering precision genomics, clinical exome diagnostics, prenatal screening, and molecular reagents.
+          </p>
+          <div class="pt-2 text-gray-400 space-y-1">
+            <p><strong>Registered Address:</strong> D.No: 19-74, 1st Floor, Deen Dayal Puram, Chinagadili, Health City, Opposite Q1 Hospital, Visakhapatnam, Andhra Pradesh – 530040</p>
+            <p><strong>Email:</strong> info@shubhakruthgenetics.com</p>
+            <p><strong>Helpline:</strong> +91 94944 67890 / +91 891 3500200</p>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">Company</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/" class="hover:text-white transition">Home</a></li>
+            <li><a href="/about" class="hover:text-white transition">About Us & Leadership</a></li>
+            <li><a href="/services" class="hover:text-white transition">Genetic Services</a></li>
+            <li><a href="/test-catalog" class="hover:text-white transition">Test Directory</a></li>
+            <li><a href="/genetic-counseling" class="hover:text-white transition">Genetic Counseling</a></li>
+            <li><a href="/reagents-kits" class="hover:text-white transition">Reagents & Kits Supply</a></li>
+            <li><a href="/contact" class="hover:text-white transition">Contact & Location</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Genetic Services -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">Diagnostics</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/services#wes" class="hover:text-white transition">Whole Exome Sequencing</a></li>
+            <li><a href="/services#nipt" class="hover:text-white transition">Prenatal NIPT Screening</a></li>
+            <li><a href="/services#cancer" class="hover:text-white transition">Hereditary Cancer Panels</a></li>
+            <li><a href="/services#carrier" class="hover:text-white transition">Couple Carrier Screening</a></li>
+            <li><a href="/services#cma" class="hover:text-white transition">Chromosomal Microarray</a></li>
+            <li><a href="/services#pgx" class="hover:text-white transition">Pharmacogenomics (PGx)</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Clinicians & Accreditations -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">For Clinicians</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/clinicians" class="hover:text-white transition">Clinician Portal</a></li>
+            <li><a href="/clinicians#trf" class="hover:text-white transition">Download Requisition Form</a></li>
+            <li><a href="/clinicians#sample-guide" class="hover:text-white transition">Sample Protocol Guide</a></li>
+            <li><a href="/clinicians#acmg" class="hover:text-white transition">ACMG Variant Guidelines</a></li>
+            <li><a href="/contact" class="hover:text-white transition">Sample Pickup Hotline</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Disclaimer & Credits -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+        <p>© 2026 Shubhakruth Medical Genetics Pvt. Ltd. All rights reserved.</p>
+        <div class="flex flex-wrap items-center justify-center gap-4 text-[11px] text-gray-400">
+          <a href="/privacy-policy" class="hover:text-brand-orange transition">Privacy Policy</a>
+          <a href="/terms-conditions" class="hover:text-brand-orange transition">Terms &amp; Conditions</a>
+          <a href="/refund-policy" class="hover:text-brand-orange transition">Refund &amp; Cancellation</a>
+          <a href="/shipping-policy" class="hover:text-brand-orange transition">Shipping &amp; Delivery</a>
+        </div>
+        <p class="text-center sm:text-right">
+          Designed and Developed by <a href="http://shanixdigitaltechnologies.in/" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold transition">Shanix Digital Technologies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Scroll Button (Bottom Left) -->
+  <button id="scrollProgressBtn" class="progress-scroll-btn" aria-label="Back to Top">
+    <svg class="progress-ring" viewBox="0 0 48 48">
+      <circle class="progress-ring-circle" stroke-width="3" fill="transparent" r="22" cx="24" cy="24"/>
+    </svg>
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
+  <!-- ==================== MODALS SYSTEM ==================== -->
+
+  <!-- Modal 1: Book Appointment (Interactive 2-Column Scheduler & Confirmation Engine) -->
+  <div id="modal-book-test" class="modal-overlay">
+    <div class="booking-modal-card bg-white rounded-3xl p-6 sm:p-10 max-w-4xl w-full shadow-2xl relative border border-gray-100 max-h-[92vh] overflow-y-auto">
+      <button class="modal-close-btn absolute top-5 right-5 text-gray-400 hover:text-brand-black p-2 z-10 transition">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <!-- VIEW 1: Form & Calendar Scheduling Layout (Reference 1) -->
+      <div id="booking-form-view" class="w-full">
+        <!-- Header -->
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">Book Appointment</h3>
+          <p class="text-xs sm:text-sm text-gray-500 mt-2 leading-relaxed">
+            Complete the form below to let us know which test or service you need, and schedule an appointment for your preferred time and date. You'll receive an instant confirmation receipt.
+          </p>
+        </div>
+
+        <form id="bookAppointmentForm" class="space-y-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            
+            <!-- LEFT COLUMN: Patient & Service Details -->
+            <div class="space-y-4 text-left">
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Full Name <span class="text-red-500">*</span></label>
+                <input type="text" id="patientName" required placeholder="Michael Swift / Rahul Sharma" class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 placeholder-gray-400 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Mobile Phone <span class="text-red-500">*</span></label>
+                <input type="tel" id="patientPhone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 placeholder-gray-400 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Email</label>
+                <input type="email" id="patientEmail" placeholder="patient@email.com" class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 placeholder-gray-400 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Select Service / Test <span class="text-red-500">*</span></label>
+                <div class="relative">
+                  <select id="booking-test-select" required class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition appearance-none cursor-pointer pr-10">
+                    <option value="Clinical Exome Sequencing (CES)">Clinical Exome Sequencing (CES)</option>
+                    <option value="Whole Exome Sequencing (WES Trio/Solo)">Whole Exome Sequencing (WES Trio/Solo)</option>
+                    <option value="Non-Invasive Prenatal Testing (NIPT Comprehensive)">Non-Invasive Prenatal Testing (NIPT Comprehensive)</option>
+                    <option value="Chromosomal Microarray (CMA 750K)">Chromosomal Microarray (CMA 750K)</option>
+                    <option value="Hereditary Breast & Ovarian Cancer (HBOC Panel)">Hereditary Breast & Ovarian Cancer (HBOC Panel)</option>
+                    <option value="Clinical Genetic Counseling Session">Clinical Genetic Counseling Session</option>
+                    <option value="Couple Expanded Carrier Screening (500+ Genes)">Couple Expanded Carrier Screening (500+ Genes)</option>
+                    <option value="Comprehensive Somatic Solid Tumor NGS">Comprehensive Somatic Solid Tumor NGS</option>
+                    <option value="Inherited Cardiomyopathy Panel">Inherited Cardiomyopathy Panel</option>
+                    <option value="Pharmacogenomics (PGx) Panel">Pharmacogenomics (PGx) Panel</option>
+                    <option value="Other / Custom Clinical Genetic Consultation">Other / Custom Clinical Genetic Consultation</option>
+                  </select>
+                  <i data-lucide="chevron-down" class="w-4 h-4 text-gray-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Consultation / Sample Mode <span class="text-red-500">*</span></label>
+                <div class="relative">
+                  <select id="booking-mode-select" required class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition appearance-none cursor-pointer pr-10">
+                    <option value="Home Sample Collection (Doorstep Pickup)">Home Sample Collection (Doorstep Pickup)</option>
+                    <option value="In-Person Lab Visit (Vizag HQ)">In-Person Lab Visit (Vizag HQ)</option>
+                    <option value="Online Video Consultation (Tele-Genomics)">Online Video Consultation (Tele-Genomics)</option>
+                  </select>
+                  <i data-lucide="chevron-down" class="w-4 h-4 text-gray-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 mb-1.5">Details <span class="text-gray-400 font-normal">(optional)</span></label>
+                <textarea id="patientNotes" rows="3" placeholder="Clinical indication, symptoms, referring physician name or notes..." class="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm text-gray-800 placeholder-gray-400 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none transition resize-none"></textarea>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Interactive Calendar & Time Slots -->
+            <div class="space-y-5 bg-gray-50/70 p-5 sm:p-6 rounded-2xl border border-gray-100 text-left">
+              
+              <!-- Month & Year Selectors Header -->
+              <div class="grid grid-cols-2 gap-3">
+                <div class="relative">
+                  <select id="booking-month-select" class="w-full px-3 py-2 bg-white rounded-xl border border-gray-200 text-xs sm:text-sm font-bold text-gray-800 appearance-none focus:border-brand-orange outline-none pr-8 cursor-pointer shadow-sm">
+                    <option value="0">January</option>
+                    <option value="1">February</option>
+                    <option value="2" selected>March</option>
+                    <option value="3">April</option>
+                    <option value="4">May</option>
+                    <option value="5">June</option>
+                    <option value="6">July</option>
+                    <option value="7">August</option>
+                    <option value="8">September</option>
+                    <option value="9">October</option>
+                    <option value="10">November</option>
+                    <option value="11">December</option>
+                  </select>
+                  <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-gray-500 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                </div>
+
+                <div class="relative">
+                  <select id="booking-year-select" class="w-full px-3 py-2 bg-white rounded-xl border border-gray-200 text-xs sm:text-sm font-bold text-gray-800 appearance-none focus:border-brand-orange outline-none pr-8 cursor-pointer shadow-sm">
+                    <option value="2026" selected>2026</option>
+                    <option value="2027">2027</option>
+                  </select>
+                  <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-gray-500 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                </div>
+              </div>
+
+              <!-- Days of week header -->
+              <div class="grid grid-cols-7 text-center text-xs font-semibold text-gray-400 py-1">
+                <span>Mo</span>
+                <span>Tu</span>
+                <span>We</span>
+                <span>Th</span>
+                <span>Fr</span>
+                <span>Sa</span>
+                <span>Su</span>
+              </div>
+
+              <!-- Calendar Days Grid Container -->
+              <div id="booking-calendar-grid" class="grid grid-cols-7 gap-1 sm:gap-1.5 text-center">
+                <!-- Dynamically populated by JS -->
+              </div>
+
+              <!-- Time Slots Grid -->
+              <div class="pt-2 border-t border-gray-200/80">
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-2">Available Time Slots</span>
+                <div id="booking-time-slots-grid" class="grid grid-cols-3 gap-2">
+                  <button type="button" class="booking-time-slot-btn" data-slot="10:30 am">10:30 am</button>
+                  <button type="button" class="booking-time-slot-btn" data-slot="12:00 pm">12:00 pm</button>
+                  <button type="button" class="booking-time-slot-btn selected" data-slot="13:30 pm">13:30 pm</button>
+                  <button type="button" class="booking-time-slot-btn" data-slot="14:30 pm">14:30 pm</button>
+                  <button type="button" class="booking-time-slot-btn" data-slot="16:00 pm">16:00 pm</button>
+                  <button type="button" class="booking-time-slot-btn" data-slot="17:30 pm">17:30 pm</button>
+                  <button type="button" class="booking-time-slot-btn" data-slot="18:30 pm">18:30 pm</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Bottom Full-Width Submit Button -->
+          <div class="pt-3">
+            <button type="submit" class="w-full py-4 bg-[#991B1B] hover:bg-[#7F1D1D] text-white font-extrabold text-base rounded-2xl shadow-xl hover:shadow-red-900/30 transition duration-200 flex items-center justify-center gap-2 transform hover:-translate-y-0.5">
+              <span>Submit Appointment</span>
+              <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- VIEW 2: Booking Confirmed Receipt (Reference 2) -->
+      <div id="booking-confirmation-view" class="hidden w-full max-w-md mx-auto py-2">
+        <!-- Confirmed Header -->
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center justify-center gap-2.5">
+            <h3 class="text-2xl sm:text-3xl font-bold text-gray-900">Booking confirmed!</h3>
+            <span class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-md">
+              <i data-lucide="check" class="w-4 h-4 stroke-[3]"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Receipt Card -->
+        <div class="booking-confirmed-card bg-gray-50/90 rounded-2xl p-6 sm:p-7 border border-gray-200 shadow-sm space-y-6 text-left">
+          
+          <!-- Top Row: Booking Number & QR Code -->
+          <div class="flex items-start justify-between gap-4 pb-4 border-b border-gray-200/80">
+            <div>
+              <span class="block text-xs font-semibold text-gray-400 uppercase tracking-wider">Booking Number</span>
+              <span id="receipt-booking-no" class="block text-lg sm:text-xl font-extrabold text-gray-900 mt-0.5 tracking-wide">23058950378</span>
+            </div>
+            
+            <!-- Crisp Stylized QR Code Graphic -->
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-white p-1.5 rounded-xl border border-gray-200 shadow-sm flex items-center justify-center shrink-0">
+              <svg viewBox="0 0 100 100" class="w-full h-full text-gray-900" fill="currentColor">
+                <!-- QR Corner 1 -->
+                <rect x="10" y="10" width="26" height="26" rx="4" fill="currentColor"/>
+                <rect x="15" y="15" width="16" height="16" rx="2" fill="white"/>
+                <rect x="19" y="19" width="8" height="8" rx="1" fill="currentColor"/>
+                <!-- QR Corner 2 -->
+                <rect x="64" y="10" width="26" height="26" rx="4" fill="currentColor"/>
+                <rect x="69" y="15" width="16" height="16" rx="2" fill="white"/>
+                <rect x="73" y="19" width="8" height="8" rx="1" fill="currentColor"/>
+                <!-- QR Corner 3 -->
+                <rect x="10" y="64" width="26" height="26" rx="4" fill="currentColor"/>
+                <rect x="15" y="69" width="16" height="16" rx="2" fill="white"/>
+                <rect x="19" y="73" width="8" height="8" rx="1" fill="currentColor"/>
+                <!-- QR Data Matrix Dots -->
+                <rect x="42" y="12" width="6" height="6" rx="1"/>
+                <rect x="52" y="18" width="6" height="6" rx="1"/>
+                <rect x="42" y="28" width="6" height="6" rx="1"/>
+                <rect x="52" y="34" width="6" height="6" rx="1"/>
+                <rect x="12" y="44" width="6" height="6" rx="1"/>
+                <rect x="24" y="44" width="6" height="6" rx="1"/>
+                <rect x="36" y="44" width="6" height="6" rx="1"/>
+                <rect x="48" y="48" width="8" height="8" rx="1" fill="#FF6F00"/>
+                <rect x="64" y="44" width="6" height="6" rx="1"/>
+                <rect x="76" y="44" width="6" height="6" rx="1"/>
+                <rect x="44" y="64" width="6" height="6" rx="1"/>
+                <rect x="56" y="64" width="6" height="6" rx="1"/>
+                <rect x="68" y="64" width="6" height="6" rx="1"/>
+                <rect x="80" y="64" width="6" height="6" rx="1"/>
+                <rect x="44" y="76" width="6" height="6" rx="1"/>
+                <rect x="64" y="76" width="6" height="6" rx="1"/>
+                <rect x="76" y="76" width="6" height="6" rx="1"/>
+                <rect x="56" y="84" width="6" height="6" rx="1"/>
+                <rect x="84" y="84" width="6" height="6" rx="1"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Middle Row: Doctor / Test & Consultation Mode -->
+          <div class="grid grid-cols-2 gap-4 pb-4 border-b border-gray-200/80">
+            <div>
+              <span class="block text-xs font-semibold text-gray-400">Doctor / Test</span>
+              <span id="receipt-doctor-test" class="block text-sm font-bold text-gray-900 mt-0.5 leading-snug">Dr. Cris Jhonson / CES Test</span>
+              <span class="block text-[11px] text-gray-500 mt-0.5">Genomics Specialist</span>
+            </div>
+            <div>
+              <span class="block text-xs font-semibold text-gray-400">Consultation</span>
+              <span id="receipt-consult-mode" class="block text-sm font-bold text-gray-900 mt-0.5">Online Video</span>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Date & Time -->
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <span class="block text-xs font-semibold text-gray-400">Date</span>
+              <span id="receipt-date" class="block text-sm font-bold text-gray-900 mt-0.5">Wednesday 25 June 2026</span>
+            </div>
+            <div>
+              <span class="block text-xs font-semibold text-gray-400">Time</span>
+              <span id="receipt-time" class="block text-sm font-bold text-gray-900 mt-0.5">10.00 am - 11.00 am</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="mt-6 space-y-3">
+          <button type="button" id="receipt-btn-home" class="w-full py-3.5 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-xl shadow-lg transition duration-200 text-sm flex items-center justify-center gap-2">
+            <span>Back to home</span>
+          </button>
+          <button type="button" id="receipt-btn-schedule" class="w-full py-3.5 bg-white hover:bg-gray-50 text-gray-800 font-bold rounded-xl border border-gray-300 transition duration-200 text-sm flex items-center justify-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4 text-gray-600"></i>
+            <span>Appointment schedule / Download</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modal 2: Genetic Counseling Appointment -->
+  <div id="modal-consult" class="modal-overlay">
+    <div class="modal-card bg-white rounded-3xl p-6 sm:p-8 max-w-lg w-full shadow-2xl relative border border-gray-100">
+      <button class="modal-close-btn absolute top-5 right-5 text-gray-400 hover:text-brand-black p-2">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-orange bg-brand-tint px-3 py-1 rounded-full">Clinical Consultation</span>
+        <h3 class="text-2xl font-extrabold text-brand-black mt-2">Book Genetic Counseling</h3>
+        <p class="text-xs text-gray-500 mt-1">Virtual tele-counseling or in-person session at Health City Visakhapatnam.</p>
+      </div>
+
+      <form id="consultForm" class="space-y-4 text-xs">
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Your Full Name *</label>
+          <input type="text" id="consultName" required placeholder="e.g. Smt. Lakshmi" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none">
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block font-bold text-gray-700 mb-1">Phone Number *</label>
+            <input type="tel" required placeholder="+91 94944 67890" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none">
+          </div>
+          <div>
+            <label class="block font-bold text-gray-700 mb-1">Preferred Mode</label>
+            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange outline-none bg-white">
+              <option>Virtual / Video Call (Google Meet)</option>
+              <option>In-Person (Health City Vizag)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Reason for Consultation *</label>
+          <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange outline-none bg-white">
+            <option>Pre-test Counseling (Understanding Genetic Tests)</option>
+            <option>Post-test Counseling (Report Interpretation & Pedigree)</option>
+            <option>Prenatal / Recurrent Pregnancy Loss Consult</option>
+            <option>Hereditary Cancer Family Risk Evaluation</option>
+            <option>Childhood Developmental Delay / Rare Syndrome</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Brief Medical / Clinical Summary</label>
+          <textarea rows="3" placeholder="Please mention any ongoing symptoms, past test reports, or family history..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange outline-none"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 bg-brand-orange hover:bg-brand-accent text-white font-bold rounded-xl shadow-lg transition duration-200 text-sm mt-2 flex items-center justify-center gap-2">
+          <span>Request Counseling Appointment</span>
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal 3: Test Details Popover -->
+  <div id="modal-test-details" class="modal-overlay">
+    <div class="modal-card bg-white rounded-3xl p-6 sm:p-8 max-w-xl w-full shadow-2xl relative border border-gray-100">
+      <button class="modal-close-btn absolute top-5 right-5 text-gray-400 hover:text-brand-black p-2">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <span id="detail-tagline" class="text-xs font-bold uppercase tracking-wider text-brand-orange bg-brand-tint px-3 py-1 rounded-full">Test Details</span>
+      <h3 id="detail-title" class="text-2xl font-extrabold text-brand-black mt-2">Clinical Test Name</h3>
+      
+      <p id="detail-desc" class="text-xs text-gray-600 mt-3 leading-relaxed">Detailed clinical test summary.</p>
+
+      <div class="mt-5 grid grid-cols-2 gap-3 text-xs bg-gray-50 p-4 rounded-2xl border border-gray-100">
+        <div>
+          <span class="text-gray-500 font-semibold block">Sample Type:</span>
+          <span id="detail-sample" class="font-bold text-brand-black">3 ml EDTA Whole Blood</span>
+        </div>
+        <div>
+          <span class="text-gray-500 font-semibold block">Turnaround Time:</span>
+          <span id="detail-tat" class="font-bold text-brand-orange">14 Working Days</span>
+        </div>
+        <div>
+          <span class="text-gray-500 font-semibold block">Methodology:</span>
+          <span id="detail-method" class="font-bold text-brand-black">Next-Generation Sequencing</span>
+        </div>
+        <div>
+          <span class="text-gray-500 font-semibold block">Coverage / Target:</span>
+          <span id="detail-genes" class="font-bold text-brand-black">Exonic Regions</span>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button class="modal-close-btn px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-brand-black font-bold text-xs rounded-xl transition">
+          Close
+        </button>
+        <button id="detail-book-btn" class="px-6 py-2.5 bg-brand-orange hover:bg-brand-accent text-white font-bold text-xs rounded-xl shadow transition flex items-center gap-1.5">
+          <span>Book This Test</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: INTERACTIVE SAMPLE ACMG REPORT INSPECTOR (NEW UI/UX) -->
+  <div id="modal-sample-report" class="modal-overlay">
+    <div class="modal-card bg-white rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative border border-gray-100">
+      <button class="modal-close-btn absolute top-5 right-5 text-gray-400 hover:text-brand-black p-2">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Report Header -->
+      <div class="flex items-center gap-3 mb-4 pb-4 border-b border-gray-200">
+        <div class="w-10 h-10 rounded-xl bg-brand-orange text-white flex items-center justify-center font-bold">
+          <i data-lucide="file-check-2" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-orange bg-brand-tint px-2.5 py-0.5 rounded-full">ACMG 5-Tier Format</span>
+          <h3 class="text-xl font-black text-brand-black">Clinical Diagnostic Report Inspector</h3>
+        </div>
+      </div>
+
+      <!-- Variant Selectors Tabs -->
+      <div class="mb-4">
+        <span class="text-xs font-bold text-gray-500 uppercase tracking-wider block mb-2">Select Diagnostic Sample Case to Inspect:</span>
+        <div class="flex flex-wrap gap-2 text-xs font-bold">
+          <button onclick="window.selectSampleReportVariant('brca1')" data-variant="brca1" class="report-variant-tab px-3.5 py-2 rounded-xl bg-brand-orange text-white transition flex items-center gap-1.5">
+            <i data-lucide="dna" class="w-3.5 h-3.5"></i>
+            <span>Hereditary Cancer (BRCA1)</span>
+          </button>
+          <button onclick="window.selectSampleReportVariant('cftr')" data-variant="cftr" class="report-variant-tab px-3.5 py-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 transition flex items-center gap-1.5">
+            <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i>
+            <span>Carrier Screening (CFTR)</span>
+          </button>
+          <button onclick="window.selectSampleReportVariant('trisomy21')" data-variant="trisomy21" class="report-variant-tab px-3.5 py-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 transition flex items-center gap-1.5">
+            <i data-lucide="baby" class="w-3.5 h-3.5"></i>
+            <span>NIPT (Trisomy 21)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Report Body -->
+      <div id="sample-report-body" class="space-y-4">
+        <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div>
+              <span class="text-gray-500 font-bold block">Gene / Locus:</span>
+              <span class="text-brand-black font-black text-sm">BRCA1</span>
+            </div>
+            <div>
+              <span class="text-gray-500 font-bold block">ACMG Classification:</span>
+              <span class="px-2.5 py-0.5 bg-red-100 text-red-700 font-bold rounded-full inline-block mt-0.5">Pathogenic (Class 1)</span>
+            </div>
+            <div>
+              <span class="text-gray-500 font-bold block">Variant Nomenclature:</span>
+              <span class="font-mono text-gray-800">NM_007294.4:c.68_69delAG (p.Glu23Valfs*17)</span>
+            </div>
+            <div>
+              <span class="text-gray-500 font-bold block">Zygosity:</span>
+              <span class="font-semibold text-gray-800">Heterozygous</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-gray-200">
+          <span class="text-xs font-bold text-gray-500 uppercase tracking-wider block mb-1">ACMG / AMP Classification Evidence Criteria</span>
+          <p class="text-xs text-gray-800 leading-relaxed font-mono bg-gray-50 p-2.5 rounded-lg border border-gray-100">PVS1 (Frameshift in critical domain), PS1 (Well-established pathogenic), PM2 (Extremely low allele frequency in gnomAD).</p>
+        </div>
+
+        <div class="bg-brand-tint/60 p-4 rounded-xl border border-orange-200">
+          <span class="text-xs font-bold text-brand-orange uppercase tracking-wider block mb-1">Clinical Actionability & Genetic Recommendation</span>
+          <p class="text-xs text-gray-800 leading-relaxed">High lifetime risk of Breast and Ovarian Cancer. Recommended enhanced MRI surveillance, bilateral risk-reducing surgery discussion, and cascade familial testing.</p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between pt-4 border-t border-gray-200">
+        <a href="/clinicians" class="text-xs font-bold text-brand-orange hover:underline flex items-center gap-1">
+          <span>Read Clinician ACMG Guide</span>
+          <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button class="modal-close-btn px-6 py-2.5 bg-brand-black hover:bg-gray-800 text-white font-bold text-xs rounded-xl transition">
+          Close Inspector
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: INTERACTIVE SAMPLE & TRF LIVE TRACKER MODAL (NEW UI/UX) -->
+  <div id="modal-sample-tracker" class="modal-overlay">
+    <div class="modal-card bg-white rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative border border-gray-100 max-h-[90vh] overflow-y-auto">
+      <button class="modal-close-btn absolute top-5 right-5 text-gray-400 hover:text-brand-black p-2">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4 pb-4 border-b border-gray-200">
+        <div class="w-10 h-10 rounded-xl bg-brand-orange text-white flex items-center justify-center font-bold">
+          <i data-lucide="scan-barcode" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-orange bg-brand-tint px-2.5 py-0.5 rounded-full">Real-Time LIMS Portal</span>
+          <h3 class="text-xl font-black text-brand-black">Specimen & Workflow Live Tracker</h3>
+        </div>
+      </div>
+
+      <!-- Quick Search Bar -->
+      <div class="mb-6">
+        <div class="flex gap-2">
+          <div class="relative flex-1">
+            <i data-lucide="barcode" class="w-4 h-4 text-gray-400 absolute left-3.5 top-3.5"></i>
+            <input id="tracker-barcode-input" type="text" placeholder="Enter Barcode or TRF (e.g. SMG-NIPT-9021)..." class="w-full pl-10 pr-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange outline-none font-mono text-xs uppercase font-bold">
+          </div>
+          <button onclick="window.trackSampleBarcode()" class="px-5 py-3 bg-brand-orange hover:bg-orange-600 text-white font-bold text-xs rounded-xl shadow transition flex items-center gap-1.5 shrink-0">
+            <i data-lucide="search" class="w-4 h-4"></i>
+            <span>Track</span>
+          </button>
+        </div>
+
+        <!-- Demo Presets -->
+        <div class="flex flex-wrap items-center gap-1.5 mt-2.5 text-[11px]">
+          <span class="text-gray-400 font-semibold">Demo Barcodes:</span>
+          <button onclick="window.trackSampleBarcode('SMG-NIPT-9021')" class="px-2 py-0.5 bg-gray-100 hover:bg-orange-100 hover:text-brand-orange font-mono rounded text-gray-700 transition">SMG-NIPT-9021</button>
+          <button onclick="window.trackSampleBarcode('SMG-WES-4412')" class="px-2 py-0.5 bg-gray-100 hover:bg-orange-100 hover:text-brand-orange font-mono rounded text-gray-700 transition">SMG-WES-4412</button>
+          <button onclick="window.trackSampleBarcode('SMG-ONCO-3180')" class="px-2 py-0.5 bg-gray-100 hover:bg-orange-100 hover:text-brand-orange font-mono rounded text-gray-700 transition">SMG-ONCO-3180</button>
+          <button onclick="window.trackSampleBarcode('SMG-CMA-5520')" class="px-2 py-0.5 bg-gray-100 hover:bg-orange-100 hover:text-brand-orange font-mono rounded text-gray-700 transition">SMG-CMA-5520</button>
+        </div>
+      </div>
+
+      <!-- Results Container -->
+      <div id="tracker-results-container">
+        <!-- Default initial state -->
+        <div class="p-6 text-center bg-gradient-to-b from-gray-50 to-orange-50/30 rounded-2xl border border-dashed border-orange-200">
+          <img src="assets/brandkit/illustratiions/tracking.png" alt="Live Specimen Tracking Workflow" class="w-28 h-28 object-contain mx-auto mb-3 drop-shadow-md">
+          <p class="text-xs font-bold text-brand-black">Enter a Barcode or select a Demo Barcode above</p>
+          <p class="text-[11px] text-gray-500 mt-1 max-w-md mx-auto">Real-time status updates are synchronized with our Central Accessioning LIMS in Visakhapatnam.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Speed Dial Action Dock -->
+  <div id="speedDialContainer" class="speed-dial-container">
+    <div class="speed-dial-items">
+      <button onclick="window.openModal('modal-sample-tracker')" class="speed-dial-item-btn">
+        <i data-lucide="scan-barcode" class="w-4 h-4 text-brand-orange"></i>
+        <span>Track Sample Barcode</span>
+      </button>
+      <a href="/services#test-finder-section" class="speed-dial-item-btn">
+        <i data-lucide="sparkles" class="w-4 h-4 text-brand-orange"></i>
+        <span>Test Finder Wizard</span>
+      </a>
+      <button onclick="window.openModal('modal-sample-report')" class="speed-dial-item-btn">
+        <i data-lucide="file-check-2" class="w-4 h-4 text-brand-orange"></i>
+        <span>ACMG Sample Report</span>
+      </button>
+      <button onclick="window.openModal('modal-consult')" class="speed-dial-item-btn">
+        <i data-lucide="user-check" class="w-4 h-4 text-brand-orange"></i>
+        <span>Genetic Counseling</span>
+      </button>
+      <a href="tel:+919494467890" class="speed-dial-item-btn">
+        <i data-lucide="phone-call" class="w-4 h-4 text-brand-orange"></i>
+        <span>Lab Helpline (+91 94944 67890)</span>
+      </a>
+    </div>
+
+    <button onclick="window.toggleSpeedDial()" class="speed-dial-trigger" aria-label="Quick Clinical Actions">
+      <img src="assets/brandkit/illustratiions/avtar.svg" alt="Clinical Specialist Avatar" class="w-full h-full object-contain">
+    </button>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centre for Learning (CLERT) | Shubhakruth Medical Genetics Pvt. Ltd.</title>
+  <meta name="description" content="Centre for Learning, Education, Research & Training (CLERT) — A joint academic, internship, laboratory training, and research initiative by Shubhakruth Medical Genetics Pvt. Ltd. and Dhakshayani Regenerative Medicine Pvt. Ltd.">
+  <link rel="canonical" href="https://shubhakruthgenetics.com/centre-for-learning">
+  <meta property="og:url" content="https://shubhakruthgenetics.com/centre-for-learning">
+  <link rel="icon" type="image/png" href="assets/brandkit/Favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF6F00',
+              black: '#000000',
+              gray: '#333333',
+              light: '#F5F5F5',
+              tint: '#FFF3E8',
+              accent: '#E65100'
+            }
+          },
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            script: ['Caveat', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-montserrat bg-brand-light text-brand-black antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- Preloader -->
+  <div id="sitePreloader" class="site-preloader">
+    <img src="assets/brandkit/Preloder.svg" alt="Shubhakruth Medical Genetics Preloader" class="preloader-img mb-4">
+    <div class="flex items-center gap-2 text-brand-orange">
+      <i data-lucide="dna" class="w-4 h-4 animate-spin"></i>
+      <p class="text-xs font-bold uppercase tracking-widest">Learn • Research • Innovate • Develop</p>
+    </div>
+  </div>
+
+  <!-- Top Announcement / Contact Bar -->
+  <div class="bg-[#0b0f19] text-white text-xs py-2.5 px-4 border-b border-gray-800">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4 flex-wrap justify-center text-gray-300 text-[11.5px]">
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange shrink-0"></i>
+          <span>Health City, Chinagadili, Visakhapatnam – 530040</span>
+        </span>
+        <span class="hidden md:inline text-gray-700">|</span>
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-orange shrink-0"></i>
+          <span>Helpline: +91 94944 67890 / +91 891 3500200</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3.5 flex-wrap justify-center text-[11.5px]">
+        <span class="text-brand-orange font-semibold flex items-center gap-1.5">
+          <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Incubated at VFSTR TBI</span>
+        </span>
+        <span class="text-gray-700 hidden sm:inline">|</span>
+        <a href="/clinicians" class="text-gray-300 hover:text-white transition flex items-center gap-1.5">
+          <i data-lucide="stethoscope" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Clinician Portal</span>
+        </a>
+        <span class="text-gray-700 hidden sm:inline">|</span>
+        <a href="/contact" class="text-gray-300 hover:text-white transition flex items-center gap-1.5">
+          <i data-lucide="flask-conical" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Visit Lab</span>
+        </a>
+        <div class="flex items-center gap-2 pl-2 text-gray-400 border-l border-gray-700">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-3.5 h-3.5"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="YouTube"><i data-lucide="youtube" class="w-3.5 h-3.5"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="X (Twitter)"><i data-lucide="twitter" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header transparent-nav sticky top-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-3 group focus:outline-none shrink-0 pr-4">
+          <img src="assets/brandkit/Logo.svg" alt="Shubhakruth Medical Genetics Pvt. Ltd." class="h-14 sm:h-16 w-auto transition-transform duration-300 group-hover:scale-105">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-5 2xl:space-x-6 text-[13px] font-semibold text-gray-800 tracking-tight">
+          <a href="/about" class="nav-link py-2">About Us</a>
+          <a href="/services" class="nav-link py-2">Genetic Services</a>
+          <a href="/test-catalog" class="nav-link py-2">Test Directory</a>
+          <a href="/genetic-counseling" class="nav-link py-2">Genetic Counseling</a>
+          <a href="/reagents-kits" class="nav-link py-2">Reagents & Kits</a>
+          <a href="/centre-for-learning" class="nav-link py-2 active">Centre for Learning</a>
+          <a href="/clinicians" class="nav-link py-2">For Clinicians</a>
+          <a href="/contact" class="nav-link py-2">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="hidden sm:flex items-center shrink-0">
+          <button data-open-modal="modal-book-test" class="px-5 py-2.5 bg-brand-orange hover:bg-brand-accent text-white text-xs sm:text-sm font-bold rounded-full transition duration-200 shadow-md hover:shadow-orange-500/30 flex items-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Book Test</span>
+          </button>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="mobileToggle" class="xl:hidden mobile-toggle p-2.5 rounded-lg text-brand-black hover:bg-gray-100 focus:outline-none" aria-label="Toggle navigation menu">
+          <div class="w-6 h-5 flex flex-col justify-between">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="navMenu" class="nav-menu-drawer xl:hidden">
+      <div class="w-full flex flex-col gap-3 font-semibold text-sm">
+        <a href="/about" class="nav-link py-2">About Us</a>
+        <a href="/services" class="nav-link py-2">Genetic Services</a>
+        <a href="/test-catalog" class="nav-link py-2">Test Directory</a>
+        <a href="/genetic-counseling" class="nav-link py-2">Genetic Counseling</a>
+        <a href="/reagents-kits" class="nav-link py-2">Reagents & Kits</a>
+        <a href="/centre-for-learning" class="nav-link py-2 active">Centre for Learning</a>
+        <a href="/clinicians" class="nav-link py-2">For Clinicians</a>
+        <a href="/contact" class="nav-link py-2">Contact Us</a>
+        
+        <div class="pt-4 border-t border-gray-200 flex flex-col gap-2.5">
+          <button onclick="window.openModal('modal-sample-tracker')" class="w-full py-3 bg-[#FFF3E8] text-[#E65100] border border-orange-200 text-center font-bold rounded-xl flex items-center justify-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4 text-brand-orange"></i>
+            <span>Track Sample / TRF</span>
+          </button>
+          <button onclick="window.openModal('modal-sample-report')" class="w-full py-3 bg-gray-100 text-brand-black text-center font-bold rounded-xl flex items-center justify-center gap-2 border border-gray-200">
+            <i data-lucide="bar-chart-3" class="w-4 h-4 text-brand-orange"></i>
+            <span>Inspect Sample Report</span>
+          </button>
+          <button data-open-modal="modal-book-test" class="w-full py-3 bg-brand-orange text-white text-center font-bold rounded-xl shadow flex items-center justify-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Book a Genetic Test</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-b from-brand-tint via-orange-50/40 to-white py-16 -mt-20 pt-28 lg:pt-36 border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Breadcrumb Navigation -->
+      <nav class="flex items-center gap-2 text-xs font-semibold text-gray-500 mb-6" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-orange transition flex items-center gap-1">
+          <i data-lucide="home" class="w-3.5 h-3.5"></i>
+          <span>Home</span>
+        </a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-gray-400"></i>
+        <span class="text-brand-orange font-bold">Centre for Learning (CLERT)</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-orange-200 text-brand-orange text-xs font-bold shadow-sm">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span>LEARN • RESEARCH • INNOVATE • DEVELOP</span>
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-black tracking-tight leading-tight">
+            Centre for Learning, Education, Research &amp; Training <span class="text-brand-orange">(CLERT)</span>
+          </h1>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+            A joint academic, professional training, and research-development initiative by <strong>Shubhakruth Medical Genetics Pvt. Ltd.</strong> and <strong>Dhakshayani Regenerative Medicine Pvt. Ltd.</strong>—connecting universities, students, researchers, healthcare professionals, and industry experts through hands-on internships, practical laboratory training, workshops, and research collaborations.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#clert-apply" class="px-6 py-3.5 bg-brand-orange hover:bg-brand-accent text-white font-bold text-xs sm:text-sm rounded-xl shadow-lg hover:shadow-orange-500/30 transition flex items-center gap-2">
+              <i data-lucide="file-check-2" class="w-4 h-4"></i>
+              <span>Apply for Internship / Training</span>
+            </a>
+            <a href="#clert-programs" class="px-6 py-3.5 bg-white hover:bg-gray-50 text-brand-black border border-gray-300 font-bold text-xs sm:text-sm rounded-xl transition flex items-center gap-2">
+              <i data-lucide="book-open" class="w-4 h-4 text-brand-orange"></i>
+              <span>Explore Programs &amp; Durations</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-gray-100 space-y-5">
+            <div class="flex items-center justify-between border-b border-gray-100 pb-4">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-brand-orange">Institutional Identity</p>
+                <h2 class="text-lg font-extrabold text-brand-black">Joint Academic Framework</h2>
+              </div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-tint text-brand-orange flex items-center justify-center">
+                <i data-lucide="microscope" class="w-6 h-6"></i>
+              </div>
+            </div>
+            <div class="space-y-3 text-xs text-gray-700">
+              <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-100">
+                <p class="font-bold text-brand-black">1. Medical Genetics &amp; Gene Division</p>
+                <p class="text-gray-600 mt-0.5">Operated by <strong>Shubhakruth Medical Genetics Pvt. Ltd.</strong> — Medical genetics, genomics, bioinformatics &amp; precision medicine education.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-gray-50 border border-gray-200">
+                <p class="font-bold text-brand-black">2. Regenerative Medicine &amp; Stem Cell Division</p>
+                <p class="text-gray-600 mt-0.5">Operated by <strong>Dhakshayani Regenerative Medicine Pvt. Ltd.</strong> — Stem cells, tissue engineering &amp; regenerative medicine education.</p>
+              </div>
+              <div class="grid grid-cols-2 gap-3 pt-1">
+                <div class="p-3 rounded-xl bg-white border border-gray-200 text-center">
+                  <p class="text-[11px] text-gray-500 font-semibold">Delivery Modes</p>
+                  <p class="font-bold text-brand-black mt-0.5">Online • Offline • Hybrid</p>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-gray-200 text-center">
+                  <p class="text-[11px] text-gray-500 font-semibold">Fee Payments</p>
+                  <p class="font-bold text-brand-black mt-0.5">INR via Razorpay</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two Specialized Divisions -->
+  <section class="py-16 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
+        <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Scientific Training Divisions</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-black">Two Specialized Academic Divisions</h2>
+        <p class="text-sm text-gray-600">Each parent company leads its specialized scientific curriculum while sharing central administration, admissions, and student support.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Division A: SMGPL -->
+        <div class="bg-brand-light rounded-3xl p-8 border border-gray-200 space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white flex items-center justify-center shrink-0">
+              <i data-lucide="dna" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Shubhakruth Medical Genetics Pvt. Ltd.</span>
+              <h3 class="text-xl font-extrabold text-brand-black">Medical Genetics, Genomics &amp; Precision Medicine Education</h3>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Specialized Departments</h4>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-gray-800">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Medical Genetics &amp; Genomic Medicine</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Molecular Biology &amp; Genetic Diagnostics</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Bioinformatics &amp; Computational Biology</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Genetic Counselling &amp; Clinical Genetics</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Precision Medicine &amp; Pharmacogenomics</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>CRISPR-Cas9 &amp; Gene Editing Research</li>
+              <li class="flex items-center gap-2 sm:col-span-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Research Methodology &amp; Scientific Publications</li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-200 space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Core Training Modules</h4>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">DNA Extraction &amp; Analysis</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">PCR &amp; qPCR Techniques</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Molecular Diagnostics</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Genomic Data Analysis</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Linux for Bioinformatics</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Genetic Counselling Fundamentals</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Pharmacogenomics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Division B: Dhakshayani -->
+        <div class="bg-brand-light rounded-3xl p-8 border border-gray-200 space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-black text-white flex items-center justify-center shrink-0">
+              <i data-lucide="flask-conical" class="w-6 h-6 text-brand-orange"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Dhakshayani Regenerative Medicine Pvt. Ltd.</span>
+              <h3 class="text-xl font-extrabold text-brand-black">Stem Cell, Tissue Engineering &amp; Regenerative Medicine Education</h3>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Specialized Departments</h4>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-gray-800">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Stem Cell Biology &amp; Technology</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Tissue Engineering</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Organ Regeneration Research</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Cellular &amp; Molecular Biology</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>System Regeneration</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Molecular Regeneration Research</li>
+              <li class="flex items-center gap-2 sm:col-span-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0"></i>Regenerative Medicine Research &amp; Development</li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-200 space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Core Training Modules</h4>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Cell Culture Techniques</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Stem Cell Biology Fundamentals</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Tissue Engineering Principles</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Biomaterials &amp; Scaffolds</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Cell &amp; Molecular Biology</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Regenerative Research Methods</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-gray-200 font-medium">Scientific Literature &amp; Documentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Programs & Target Participants -->
+  <section id="clert-programs" class="py-16 bg-brand-light border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- Programs & Durations -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Curriculum &amp; Tracks</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black mt-1">Academic Programs &amp; Duration</h2>
+          </div>
+
+          <div class="bg-white rounded-3xl border border-gray-200 overflow-hidden shadow-sm">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-brand-black text-white">
+                  <th class="py-3.5 px-5 font-bold">Program</th>
+                  <th class="py-3.5 px-5 font-bold">Duration</th>
+                  <th class="py-3.5 px-5 font-bold">Mode</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100">
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Student Internship</td><td class="py-3 px-5 text-gray-600">1–6 months</td><td class="py-3 px-5 text-gray-600">Online / Offline / Lab</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Research Internship</td><td class="py-3 px-5 text-gray-600">3–6 months</td><td class="py-3 px-5 text-gray-600">Hybrid / Lab-based</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Laboratory Training</td><td class="py-3 px-5 text-gray-600">1–3 months</td><td class="py-3 px-5 text-gray-600">Hands-on Lab</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Bioinformatics Training</td><td class="py-3 px-5 text-gray-600">1–3 months</td><td class="py-3 px-5 text-gray-600">Online / Hybrid</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Genetic Counselling Training</td><td class="py-3 px-5 text-gray-600">1–3 months</td><td class="py-3 px-5 text-gray-600">Online / Hybrid</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Faculty Development Program</td><td class="py-3 px-5 text-gray-600">3–7 days</td><td class="py-3 px-5 text-gray-600">Institutional / Hybrid</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Research Methodology Workshop</td><td class="py-3 px-5 text-gray-600">2–5 days</td><td class="py-3 px-5 text-gray-600">Workshop</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Scientific Webinar</td><td class="py-3 px-5 text-gray-600">1–2 days</td><td class="py-3 px-5 text-gray-600">Online</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Dissertation / Project Collaboration</td><td class="py-3 px-5 text-gray-600">3–12 months</td><td class="py-3 px-5 text-gray-600">UG / PG / PhD</td></tr>
+                <tr class="hover:bg-orange-50/40"><td class="py-3 px-5 font-semibold">Continuing Professional Education</td><td class="py-3 px-5 text-gray-600">As scheduled</td><td class="py-3 px-5 text-gray-600">Online / Hybrid</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Target Participants & Collaborations -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Eligibility</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black mt-1">Who Can Join CLERT</h2>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 border border-gray-200 shadow-sm space-y-4">
+            <h3 class="text-sm font-bold text-brand-black">Target Students &amp; Participants</h3>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Sc. / M.Sc. Biotechnology</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Sc. / M.Sc. Microbiology</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Sc. Genetics</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">M.Sc. Human Genetics</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Pharm / M.Pharm</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">Pharm.D</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Tech / M.Tech Biotechnology</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">B.Sc. / M.Sc. Bioinformatics</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">MBBS &amp; Allied Healthcare</span>
+              <span class="px-3 py-1.5 rounded-lg bg-brand-tint text-brand-accent font-semibold">PhD Scholars &amp; Fellows</span>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 border border-gray-200 shadow-sm space-y-3">
+            <h3 class="text-sm font-bold text-brand-black">University &amp; Institutional Collaborations</h3>
+            <p class="text-xs text-gray-600 leading-relaxed">
+              CLERT partners with universities, deemed universities, engineering &amp; biotechnology colleges, pharmacy &amp; medical colleges, hospitals, diagnostic laboratories, research institutes, and pharmaceutical companies for MoUs, faculty exchange, joint workshops, consultancy projects, and industrial exposure.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8-Step Student Enrollment & Operational Workflow -->
+  <section class="py-16 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
+        <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Student Journey</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-black">Enrollment &amp; Certification Workflow</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">01. APPLICATION</span>
+          <h3 class="font-bold text-sm text-brand-black">Online Application</h3>
+          <p class="text-xs text-gray-600">Submit program preferences and academic profile through the CLERT portal.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">02. VERIFICATION</span>
+          <h3 class="font-bold text-sm text-brand-black">Eligibility Review</h3>
+          <p class="text-xs text-gray-600">Academic Affairs reviews qualifications, background, and program eligibility.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">03. ADMISSION</span>
+          <h3 class="font-bold text-sm text-brand-black">Admission &amp; Payment</h3>
+          <p class="text-xs text-gray-600">Confirm enrollment and complete fee payment in INR via Razorpay with instant receipt.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">04. ALLOCATION</span>
+          <h3 class="font-bold text-sm text-brand-black">Mentor Assignment</h3>
+          <p class="text-xs text-gray-600">Assigned academic coordinator, lab trainer, and scientific mentor.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">05. TRAINING</span>
+          <h3 class="font-bold text-sm text-brand-black">Training &amp; Internship</h3>
+          <p class="text-xs text-gray-600">Structured lectures, hands-on laboratory sessions, and research activities.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">06. ASSESSMENT</span>
+          <h3 class="font-bold text-sm text-brand-black">Evaluation</h3>
+          <p class="text-xs text-gray-600">Attendance tracking, practical assessments, assignments, and project evaluation.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">07. CERTIFICATION</span>
+          <h3 class="font-bold text-sm text-brand-black">Certificate Issuance</h3>
+          <p class="text-xs text-gray-600">Company-issued completion or participation certificate upon successful completion.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-light border border-gray-200 space-y-2">
+          <span class="text-xs font-extrabold text-brand-orange">08. CAREER</span>
+          <h3 class="font-bold text-sm text-brand-black">Alumni &amp; Placement</h3>
+          <p class="text-xs text-gray-600">Ongoing alumni network access, career guidance, and placement assistance.</p>
+        </div>
+      </div>
+
+      <!-- Compliance Notice -->
+      <div class="mt-8 p-5 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+        <strong>Certification &amp; Academic Compliance Notice:</strong> CLERT operates as a joint internal educational and training division of Shubhakruth Medical Genetics Pvt. Ltd. and Dhakshayani Regenerative Medicine Pvt. Ltd. All certificates issued by CLERT are company-issued <em>Completion</em> or <em>Participation Certificates</em> and are not UGC-recognized degrees, university diplomas, or statutory clinical licensure credentials.
+      </div>
+    </div>
+  </section>
+
+  <!-- Application & Inquiry Form -->
+  <section id="clert-apply" class="py-16 bg-brand-light">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-gray-200">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Admissions &amp; Collaborations</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black mt-1">Apply for CLERT Program</h2>
+          <p class="text-xs sm:text-sm text-gray-600 mt-2">
+            Submit your details for internships, laboratory training, workshops, or institutional MoUs. Our Academic Affairs team will verify eligibility and share your Razorpay payment link.
+          </p>
+        </div>
+
+        <form id="clertApplicationForm" class="space-y-5 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Full Name *</label>
+              <input type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+            </div>
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Email Address *</label>
+              <input type="email" required placeholder="student@university.edu" class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Phone / WhatsApp *</label>
+              <input type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+            </div>
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Current Qualification *</label>
+              <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+                <option value="">Select qualification</option>
+                <option>B.Sc. / M.Sc. Biotechnology</option>
+                <option>B.Sc. / M.Sc. Microbiology</option>
+                <option>B.Sc. / M.Sc. Genetics / Human Genetics</option>
+                <option>B.Pharm / M.Pharm / Pharm.D</option>
+                <option>B.Tech / M.Tech Biotechnology</option>
+                <option>B.Sc. / M.Sc. Bioinformatics</option>
+                <option>MBBS / Allied Healthcare</option>
+                <option>PhD Scholar / Faculty / Industry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Division Preference *</label>
+              <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+                <option value="">Select division</option>
+                <option>Medical Genetics &amp; Genomics (Shubhakruth)</option>
+                <option>Stem Cell &amp; Regenerative Medicine (Dhakshayani)</option>
+                <option>University / Institutional MoU</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-bold text-gray-700 mb-1.5">Program Track *</label>
+              <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none">
+                <option value="">Select program</option>
+                <option>Student Internship (1–6 months)</option>
+                <option>Research Internship (3–6 months)</option>
+                <option>Laboratory Training (1–3 months)</option>
+                <option>Bioinformatics Training (1–3 months)</option>
+                <option>Genetic Counselling Training (1–3 months)</option>
+                <option>Dissertation / Project Collaboration (3–12 months)</option>
+                <option>Workshop / FDP / Webinar</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block font-bold text-gray-700 mb-1.5">Institution / College &amp; Notes</label>
+            <textarea rows="3" placeholder="University/College name, preferred start month, and mode (Online / Offline / Hybrid)..." class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-brand-orange outline-none"></textarea>
+          </div>
+
+          <p class="text-[11px] text-gray-500">
+            By applying, you agree to our <a href="/terms-conditions" class="text-brand-orange font-semibold hover:underline">Terms &amp; Conditions</a>, <a href="/privacy-policy" class="text-brand-orange font-semibold hover:underline">Privacy Policy</a>, and <a href="/refund-policy" class="text-brand-orange font-semibold hover:underline">Refund &amp; Cancellation Policy</a>.
+          </p>
+
+          <button type="submit" class="w-full py-4 bg-brand-orange hover:bg-brand-accent text-white font-bold text-sm rounded-xl shadow-lg hover:shadow-orange-500/30 transition flex items-center justify-center gap-2">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Submit CLERT Application</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-black text-white pt-16 pb-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800 text-xs leading-relaxed">
+        <div class="lg:col-span-2 space-y-4">
+          <img src="assets/brandkit/Logo.png" alt="Shubhakruth Medical Genetics Pvt. Ltd." class="h-12 sm:h-14 w-auto">
+          <p class="text-gray-400 pr-6">
+            <strong>Shubhakruth Medical Genetics Private Limited</strong> (CIN: U85190AP2022PTC121404). Incorporated on April 13, 2022. Incubated at VFSTR TBI Council, dedicated to delivering precision genomics, clinical exome diagnostics, prenatal screening, molecular reagents, and CLERT academic training.
+          </p>
+          <div class="pt-2 text-gray-400 space-y-1">
+            <p><strong>Registered Address:</strong> D.No: 19-74, 1st Floor, Deen Dayal Puram, Chinagadili, Health City, Opposite Q1 Hospital, Visakhapatnam, Andhra Pradesh – 530040</p>
+            <p><strong>Email:</strong> info@shubhakruthgenetics.com</p>
+            <p><strong>Helpline:</strong> +91 94944 67890 / +91 891 3500200</p>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">Company</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/" class="hover:text-white transition">Home</a></li>
+            <li><a href="/about" class="hover:text-white transition">About Us &amp; Leadership</a></li>
+            <li><a href="/services" class="hover:text-white transition">Genetic Services</a></li>
+            <li><a href="/test-catalog" class="hover:text-white transition">Test Directory</a></li>
+            <li><a href="/genetic-counseling" class="hover:text-white transition">Genetic Counseling</a></li>
+            <li><a href="/reagents-kits" class="hover:text-white transition">Reagents &amp; Kits Supply</a></li>
+            <li><a href="/centre-for-learning" class="hover:text-white transition">Centre for Learning (CLERT)</a></li>
+            <li><a href="/contact" class="hover:text-white transition">Contact &amp; Location</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">Diagnostics</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/services#wes" class="hover:text-white transition">Whole Exome Sequencing</a></li>
+            <li><a href="/services#nipt" class="hover:text-white transition">Prenatal NIPT Screening</a></li>
+            <li><a href="/services#cancer" class="hover:text-white transition">Hereditary Cancer Panels</a></li>
+            <li><a href="/services#carrier" class="hover:text-white transition">Couple Carrier Screening</a></li>
+            <li><a href="/services#cma" class="hover:text-white transition">Chromosomal Microarray</a></li>
+            <li><a href="/services#pgx" class="hover:text-white transition">Pharmacogenomics (PGx)</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider text-brand-orange">Policies &amp; Clinicians</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="/clinicians" class="hover:text-white transition">Clinician Portal</a></li>
+            <li><a href="/privacy-policy" class="hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="/terms-conditions" class="hover:text-white transition">Terms &amp; Conditions</a></li>
+            <li><a href="/refund-policy" class="hover:text-white transition">Refund &amp; Cancellation</a></li>
+            <li><a href="/shipping-policy" class="hover:text-white transition">Shipping &amp; Delivery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+        <p>© 2026 Shubhakruth Medical Genetics Pvt. Ltd. All rights reserved. Payments secured by Razorpay.</p>
+        <p class="text-center sm:text-right">
+          Designed and Developed by <a href="http://shanixdigitaltechnologies.in/" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:underline font-bold transition">Shanix Digital Technologies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    const clertForm = document.getElementById('clertApplicationForm');
+    if (clertForm) {
+      clertForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (window.showToast) {
+          window.showToast('CLERT application received! Our Academic Affairs team will contact you with eligibility & Razorpay fee details.', 'success');
+        }
+        clertForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>
