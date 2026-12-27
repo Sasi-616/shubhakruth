@@ -18,13 +18,16 @@
 /* --- Base Enhancements --- */
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
   background-color: var(--color-light-gray);
   color: var(--color-deep-black);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 /* Custom Scrollbar */
@@ -180,9 +183,13 @@ body {
 }
 
 @media (max-width: 640px) {
+  .site-header {
+    padding: 0.5rem 0.75rem 0 0.75rem;
+    margin-bottom: -0.5rem;
+  }
   .site-header a img {
-    height: 44px;
-    max-height: 48px;
+    height: 40px;
+    max-height: 44px;
   }
 }
 
